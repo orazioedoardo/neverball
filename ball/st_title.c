@@ -470,8 +470,14 @@ static int title_keybd(int c, int d)
 {
     if (d)
     {
+        /*
+         * On the web, only the Exit button quits the game: Escape (and B)
+         * go back in the other menus, and are easily pressed once too many.
+         */
+#ifndef __EMSCRIPTEN__
         if (c == KEY_EXIT)
             return title_action(GUI_BACK, 0);
+#endif
         if (c >= SDLK_a && c <= SDLK_z)
             return title_action(GUI_CHAR, c);
     }
@@ -486,8 +492,10 @@ static int title_buttn(int b, int d)
 
         if (config_tst_d(CONFIG_JOYSTICK_BUTTON_A, b))
             return title_action(gui_token(active), gui_value(active));
+#ifndef __EMSCRIPTEN__
         if (config_tst_d(CONFIG_JOYSTICK_BUTTON_B, b))
             return title_action(GUI_BACK, 0);
+#endif
     }
     return 1;
 }
