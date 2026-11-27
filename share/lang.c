@@ -80,6 +80,16 @@ void gt_init(const char *domain, const char *pref)
     else
         set_env_var("LANGUAGE", default_lang);
 
+#ifdef __EMSCRIPTEN__
+    /*
+     * Emscripten's gettext (musl's) takes the language from the LC_MESSAGES
+     * locale instead of LANGUAGE: the one picked, or else the browser's
+     * (Emscripten sets LANG from it).
+     */
+
+    setlocale(LC_MESSAGES, pref && *pref ? pref : "");
+#endif
+
     /* Set up gettext. */
 
     bindtextdomain(domain, dir);

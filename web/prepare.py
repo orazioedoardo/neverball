@@ -2,13 +2,15 @@
 """Prepares Neverball's data for the web build (web/CMakeLists.txt): the game's data folder, with every level set,
 ball and course, and the maps compiled, as Neverball's packages have them.
 
-    web/prepare.py DATA OUTPUT --mapc MAPC --node NODE --cache CACHE
+    web/prepare.py DATA OUTPUT --po PO --mapc MAPC --node NODE --cache CACHE
 
 DATA is the game's data folder, OUTPUT where its copy goes, which the web build preloads at /data. MAPC is mapc
 built for Node (mapc.js), run with NODE. The maps are compiled to .sol files next to them, and the maps themselves
 left out, as are the images' and models' sources (as Neverball's packages leave them out: mk/package.mk). The
-compiled maps are kept in CACHE, and compiled again only when mapc, or the data, change. OUTPUT is redone whenever
-this script, mapc or the data change; when it's done, OUTPUT/.stamp is rewritten, which relinks the web build.
+compiled maps are kept in CACHE, and compiled again only when mapc, or the data, change. The translations in PO (the
+game's po folder) are compiled with msgfmt to OUTPUT/locale, where the web build looks for them. OUTPUT is redone
+whenever this script, mapc, the data or the translations change; when it's done, OUTPUT/.stamp is rewritten, which
+relinks the web build.
 """
 
 import argparse
@@ -27,15 +29,16 @@ def files(folder):
     return sorted(p for p in folder.rglob("*") if p.is_file())
 
 
-def version(data, mapc):
-    """What the data is made from: this script, mapc (its .js and .wasm), and the data's files (by name, size and
-    modification time)."""
+def version(data, po, mapc):
+    """What the data is made from: this script, mapc (its .js and .wasm), and the data's files and the translations
+    (by name, size and modification time)."""
     h = hashlib.sha256(Path(__file__).read_bytes())
     for path in (mapc, mapc.with_suffix(".wasm")):
         h.update(path.read_bytes())
-    for path in files(data):
+    for path in [*files(data), *sorted(po.glob("*.po"))]:
         st = path.stat()
-        h.update(f"{path.relative_to(data)}\0{st.st_size}\0{st.st_mtime_ns}\n".encode())
+        name = path.name if path.parent == po else path.relative_to(data)
+        h.update(f"{name}\0{st.st_size}\0{st.st_mtime_ns}\n".encode())
     return h.hexdigest()
 
 
@@ -43,13 +46,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("data", type=Path, help="the game's data folder")
     parser.add_argument("output", type=Path, help="where to put the data")
+    parser.add_argument("--po", type=Path, required=True, help="the game's translations (its po folder)")
     parser.add_argument("--mapc", type=Path, required=True, help="mapc built for Node (mapc.js)")
     parser.add_argument("--node", required=True, help="Node")
     parser.add_argument("--cache", type=Path, required=True, help="where to keep the compiled maps")
     args = parser.parse_args()
-    data, output, mapc = args.data.resolve(), args.output.resolve(), args.mapc.resolve()
+    data, output, po, mapc = args.data.resolve(), args.output.resolve(), args.po.resolve(), args.mapc.resolve()
+    if not shutil.which("msgfmt"):
+        sys.exit("Not found: msgfmt (gettext), for the translations")
 
-    current = version(data, mapc)
+    current = version(data, po, mapc)
     stamp = output / ".stamp"
     if stamp.exists() and stamp.read_text() == current:
         print(f"{output} is up to date")
@@ -89,6 +95,14 @@ def main():
     with ThreadPoolExecutor(os.cpu_count()) as pool:
         list(pool.map(compile_map, maps))
     print(f"{len(maps)} maps", flush=True)
+
+    # The translations, where gettext looks for them: locale/LANG/LC_MESSAGES/neverball.mo (po/Makefile)
+    languages = sorted(po.glob("*.po"))
+    for source in languages:
+        mo = output / "locale" / source.stem / "LC_MESSAGES" / "neverball.mo"
+        mo.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run(["msgfmt", "-o", str(mo), str(source)], check=True)
+    print(f"{len(languages)} translations", flush=True)
     stamp.write_text(current)
 
 
