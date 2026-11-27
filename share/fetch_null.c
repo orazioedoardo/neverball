@@ -14,6 +14,9 @@
 
 #include "fetch.h"
 
+/* No event is a fetch event (the main loop compares each event's type with it). */
+unsigned long FETCH_EVENT = (unsigned long) -1;
+
 void fetch_enable(int enable)
 {
 }
