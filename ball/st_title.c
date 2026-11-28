@@ -196,7 +196,7 @@ static const char *pick_motd_text(void)
     if (idx < 0)
         idx = rand_between(0, ARRAYSIZE(splash_texts) - 1);
 
-    return splash_texts[idx];
+    return _(splash_texts[idx]);
 }
 
 static int show_motd_text(void)
