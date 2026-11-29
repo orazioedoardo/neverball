@@ -411,6 +411,7 @@ struct state st_conf_gameplay = {
 /*---------------------------------------------------------------------------*/
 
 static int mouse_id[11];
+static int keyboard_id[11];
 
 /*
  * This maps mouse_sense 300 (default) to the 7th of an 11 button
@@ -434,9 +435,33 @@ static int mouse_id[11];
 #define MOUSE_RANGE_UNMAP(i) \
     (MOUSE_RANGE_MAX - (i * MOUSE_RANGE_INC))
 
+/*
+ * How quickly the floor follows the arrow keys (and a gamepad's stick):
+ * the joystick_response values for the slider's 11 steps, in milliseconds,
+ * slowest first, each about 20% quicker than the one before. The default,
+ * 250, is the 7th.
+ */
+
+static const int keyboard_response[11] = {
+    1000, 800, 630, 500, 400, 320, 250, 200, 160, 125, 100
+};
+
+static int keyboard_response_step(void)
+{
+    int r = config_get_d(CONFIG_JOYSTICK_RESPONSE);
+    int i;
+
+    for (i = 0; i < ARRAYSIZE(keyboard_response) - 1; i++)
+        if (r >= (keyboard_response[i] + keyboard_response[i + 1]) / 2)
+            break;
+
+    return i;
+}
+
 enum
 {
     CONTROLS_MOUSE_SENSE = GUI_LAST,
+    CONTROLS_KEYBOARD_RESPONSE,
     CONTROLS_JOYSTICK,
     CONTROLS_TOUCH
 };
@@ -446,6 +471,7 @@ static struct state *controls_back;
 static int controls_action(int tok, int val)
 {
     int mouse = MOUSE_RANGE_MAP(config_get_d(CONFIG_MOUSE_SENSE));
+    int keyboard = keyboard_response_step();
     int r = 1;
 
     audio_play(AUD_MENU, 1.0f);
@@ -462,6 +488,13 @@ static int controls_action(int tok, int val)
 
         gui_toggle(mouse_id[val]);
         gui_toggle(mouse_id[mouse]);
+        break;
+
+    case CONTROLS_KEYBOARD_RESPONSE:
+        config_set_d(CONFIG_JOYSTICK_RESPONSE, keyboard_response[val]);
+
+        gui_toggle(keyboard_id[val]);
+        gui_toggle(keyboard_id[keyboard]);
         break;
 
     case CONTROLS_JOYSTICK:
@@ -487,6 +520,9 @@ static int controls_gui(void)
 
         conf_slider(id, _("Mouse Sensitivity"), CONTROLS_MOUSE_SENSE, mouse,
                     mouse_id, ARRAYSIZE(mouse_id));
+        conf_slider(id, _("Keyboard Response"), CONTROLS_KEYBOARD_RESPONSE,
+                    keyboard_response_step(),
+                    keyboard_id, ARRAYSIZE(keyboard_id));
 
         gui_space(id);
 

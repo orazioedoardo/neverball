@@ -222,6 +222,10 @@ msgstr "Stile visuale"
 msgid "Mouse Sensitivity"
 msgstr "Sensibilità mouse"
 
+#: ball/st_conf.c:522
+msgid "Keyboard Response"
+msgstr "Reattività tastiera"
+
 #: ball/st_conf.c:493 share/st_common.c:930
 msgid "Gamepad"
 msgstr "Controller"
