@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Neverball\n"
 "Report-Msgid-Bugs-To: robert.kooima@gmail.com\n"
-"POT-Creation-Date: 2026-09-30 12:18+0300\n"
-"PO-Revision-Date: 2014-05-20 17:06+0000\n"
+"POT-Creation-Date: 2026-11-27 19:01+0100\n"
+"PO-Revision-Date: 2026-11-28 12:00+0100\n"
 "Last-Translator: GunChleoc\n"
 "Language-Team: Italian (http://www.transifex.com/projects/p/neverball/"
 "language/it/)\n"
@@ -22,19 +22,19 @@ msgstr ""
 
 #: ball/game_common.c:28
 msgid "Aborted"
-msgstr "Chiuso"
+msgstr "Interrotto"
 
 #: ball/game_common.c:29
 msgid "Time-out"
-msgstr "Tempo scaduto!"
+msgstr "Tempo scaduto"
 
 #: ball/game_common.c:30
 msgid "Success"
-msgstr "Vittoria"
+msgstr "Riuscito"
 
 #: ball/game_common.c:31
 msgid "Fall-out"
-msgstr "Caduto!"
+msgstr "Caduta"
 
 #: ball/game_common.c:32 ball/progress.c:412
 msgid "Unknown"
@@ -42,28 +42,28 @@ msgstr "Sconosciuto"
 
 #: ball/game_common.c:45
 msgid "Manual Camera"
-msgstr "Manuale"
+msgstr "Visuale manuale"
 
 #: ball/game_common.c:47
 msgid "Lazy Camera"
-msgstr "Rigida"
+msgstr "Visuale lenta"
 
 #: ball/game_common.c:51 ball/st_conf.c:372
 msgid "1.4 Classic"
-msgstr ""
+msgstr "Classica 1.4"
 
 #: ball/game_common.c:52 ball/st_conf.c:373
 msgid "1.6 Classic"
-msgstr ""
+msgstr "Classica 1.6"
 
 #: ball/game_common.c:53
 msgid "Chase Camera"
-msgstr "Flessibile"
+msgstr "Visuale a inseguimento"
 
 #: ball/game_common.c:57
 #, c-format
 msgid "Camera %d"
-msgstr "Camera %d"
+msgstr "Visuale %d"
 
 #: ball/game_common.h:10
 msgid "snd/select.ogg"
@@ -97,25 +97,25 @@ msgstr "snd/time.ogg"
 msgid "snd/over.ogg"
 msgstr "snd/over.ogg"
 
-#: ball/hud.c:72 ball/st_demo.c:224 ball/st_goal.c:167
+#: ball/hud.c:72 ball/st_demo.c:224 ball/st_goal.c:166
 msgid "Coins"
 msgstr "Monete"
 
 #: ball/hud.c:73
 msgid "Goal"
-msgstr "Goal"
+msgstr "Traguardo"
 
-#: ball/hud.c:93 ball/st_goal.c:155
+#: ball/hud.c:93 ball/st_goal.c:154
 msgid "Balls"
 msgstr "Palline"
 
-#: ball/hud.c:94 ball/st_goal.c:161 putt/hud.c:46
+#: ball/hud.c:94 ball/st_goal.c:160 putt/hud.c:59
 msgid "Score"
 msgstr "Punteggio"
 
 #: ball/progress.c:409 ball/st_help.c:278
 msgid "Challenge Mode"
-msgstr "Modalità Sfida"
+msgstr "Modalità sfida"
 
 #: ball/progress.c:409 ball/st_start.c:219
 msgid "Challenge"
@@ -123,7 +123,7 @@ msgstr "Sfida"
 
 #: ball/progress.c:410 ball/st_help.c:265
 msgid "Normal Mode"
-msgstr "Modalità Sblocco"
+msgstr "Modalità normale"
 
 #: ball/progress.c:410
 msgid "Normal"
@@ -131,11 +131,11 @@ msgstr "Normale"
 
 #: ball/progress.c:411
 msgid "Standalone Mode"
-msgstr "Modalità Singola"
+msgstr "Modalità livello singolo"
 
 #: ball/progress.c:411
 msgid "Standalone"
-msgstr "Portabile"
+msgstr "Livello singolo"
 
 #: ball/progress.c:412
 msgid "Unknown Mode"
@@ -143,21 +143,22 @@ msgstr "Modalità sconosciuta"
 
 #: ball/st_ball.c:185 ball/st_conf.c:159
 msgid "Ball Model"
-msgstr "Modello"
+msgstr "Modello pallina"
 
 #: ball/st_ball.c:187 ball/st_demo.c:348 ball/st_help.c:114 ball/st_start.c:184
-#: ball/util.c:387 share/gui.c:2780 share/st_common.c:98 share/st_package.c:384
-#: putt/st_all.c:411 putt/st_all.c:559 putt/st_conf.c:120
+#: ball/util.c:382 share/gui.c:2815 share/st_common.c:120
+#: share/st_package.c:384 putt/st_all.c:442 putt/st_all.c:590
+#: putt/st_conf.c:120
 msgid "Back"
-msgstr "<<"
+msgstr "Indietro"
 
-#: ball/st_conf.c:143 ball/st_pause.c:92 putt/st_all.c:660 putt/st_conf.c:118
+#: ball/st_conf.c:143 ball/st_pause.c:91 putt/st_all.c:691 putt/st_conf.c:118
 msgid "Options"
 msgstr "Opzioni"
 
-#: ball/st_conf.c:145 share/st_common.c:361 putt/st_conf.c:130
+#: ball/st_conf.c:145 share/st_common.c:391 putt/st_conf.c:130
 msgid "Graphics"
-msgstr "Video"
+msgstr "Grafica"
 
 #: ball/st_conf.c:145 ball/st_conf.c:146 ball/st_conf.c:147 ball/st_conf.c:493
 #: ball/st_conf.c:497 putt/st_conf.c:128
@@ -165,46 +166,45 @@ msgid "Configure"
 msgstr "Configura"
 
 #: ball/st_conf.c:146 ball/st_conf.c:361
-#, fuzzy
-#| msgid "Replay"
 msgid "Gameplay"
-msgstr "Replay"
+msgstr "Gioco"
 
 #: ball/st_conf.c:147 ball/st_conf.c:486 ball/st_help.c:112
 msgid "Controls"
-msgstr "Controlli"
+msgstr "Comandi"
 
 #: ball/st_conf.c:151 putt/st_conf.c:148
 msgid "Sound Volume"
-msgstr "Volume"
+msgstr "Volume effetti"
 
 #: ball/st_conf.c:153 putt/st_conf.c:164
 msgid "Music Volume"
-msgstr "Musica"
+msgstr "Volume musica"
 
 #: ball/st_conf.c:158 ball/st_name.c:103
 msgid "Player Name"
-msgstr "Nome"
+msgstr "Nome giocatore"
 
-#: ball/st_conf.c:160 share/st_common.c:677 putt/st_conf.c:174
+#: ball/st_conf.c:160 share/st_common.c:715 putt/st_conf.c:174
 msgid "Language"
 msgstr "Lingua"
 
-#: ball/st_conf.c:174 ball/st_conf.c:371 share/st_common.c:688
+#: ball/st_conf.c:174 ball/st_conf.c:371 share/st_common.c:726
 msgid "Default"
-msgstr "Default"
+msgstr "Predefinita"
 
 #: ball/st_conf.c:181
 msgid ""
-"Copyright © 2025 Neverball authors\n"
+"Copyright © 2026 Neverball authors\n"
 "Neverball is free software available under the terms of GPL v2 or later."
 msgstr ""
+"Copyright © 2026 gli autori di Neverball\n"
+"Neverball è un software libero distribuito secondo i termini della GPL v2 o "
+"successiva."
 
 #: ball/st_conf.c:363
-#, fuzzy
-#| msgid "Goal State in Completed Levels"
 msgid "Completed Levels"
-msgstr "Stato Obiettivo in Livelli Completati"
+msgstr "Livelli completati"
 
 #: ball/st_conf.c:365
 msgid "Locked"
@@ -215,54 +215,50 @@ msgid "Unlocked"
 msgstr "Sbloccato"
 
 #: ball/st_conf.c:379
-#, fuzzy
-#| msgid "Camera %d"
 msgid "Camera Preset"
-msgstr "Camera %d"
+msgstr "Stile visuale"
 
 #: ball/st_conf.c:488
 msgid "Mouse Sensitivity"
-msgstr "Sensibilità"
+msgstr "Sensibilità mouse"
 
-#: ball/st_conf.c:493 share/st_common.c:892
+#: ball/st_conf.c:493 share/st_common.c:930
 msgid "Gamepad"
-msgstr ""
+msgstr "Controller"
 
 #: ball/st_conf.c:497 ball/st_conf.c:571
 msgid "Touch"
-msgstr ""
+msgstr "Touch"
 
 #: ball/st_conf.c:575
 msgid "Left Tilt"
-msgstr ""
+msgstr "Inclina con la sinistra"
 
 #: ball/st_conf.c:576
 msgid "Right Tilt"
-msgstr ""
+msgstr "Inclina con la destra"
 
 #: ball/st_conf.c:577
 msgid "Dynamic"
-msgstr ""
+msgstr "Dinamica"
 
 #: ball/st_conf.c:583
-#, fuzzy
-#| msgid "Modes"
 msgid "Mode"
 msgstr "Modalità"
 
 #: ball/st_conf.c:589
 msgid "Invert Rotation"
-msgstr ""
+msgstr "Inverti rotazione"
 
-#: ball/st_conf.c:592 share/st_common.c:370 share/st_common.c:388
-#: share/st_common.c:394 share/st_common.c:402 share/st_common.c:404
-#: share/st_common.c:406
+#: ball/st_conf.c:592 share/st_common.c:400 share/st_common.c:418
+#: share/st_common.c:424 share/st_common.c:432 share/st_common.c:434
+#: share/st_common.c:436 share/st_common.c:443
 msgid "On"
-msgstr "Si"
+msgstr "Sì"
 
-#: ball/st_conf.c:592 share/st_common.c:342 share/st_common.c:370
-#: share/st_common.c:388 share/st_common.c:394 share/st_common.c:402
-#: share/st_common.c:404 share/st_common.c:406
+#: ball/st_conf.c:592 share/st_common.c:372 share/st_common.c:400
+#: share/st_common.c:418 share/st_common.c:424 share/st_common.c:432
+#: share/st_common.c:434 share/st_common.c:436 share/st_common.c:443
 msgid "Off"
 msgstr "No"
 
@@ -272,13 +268,13 @@ msgstr "Tempo"
 
 #: ball/st_demo.c:225
 msgid "Status"
-msgstr "Stato"
+msgstr "Esito"
 
 #: ball/st_demo.c:256 ball/st_demo.c:472
 msgid "Replay"
 msgstr "Replay"
 
-#: ball/st_demo.c:257 putt/st_all.c:769
+#: ball/st_demo.c:257 putt/st_all.c:800
 msgid "Player"
 msgstr "Giocatore"
 
@@ -288,11 +284,11 @@ msgstr "Data"
 
 #: ball/st_demo.c:319
 msgid "Select Replay"
-msgstr "Seleziona Replay"
+msgstr "Scegli un replay"
 
 #: ball/st_demo.c:346
 msgid "No Replays"
-msgstr "Nessun Replay"
+msgstr "Nessun replay"
 
 #: ball/st_demo.c:669
 msgid "Replay Paused"
@@ -300,7 +296,7 @@ msgstr "Replay in pausa"
 
 #: ball/st_demo.c:671
 msgid "Replay Ends"
-msgstr "Fine"
+msgstr "Fine del replay"
 
 #: ball/st_demo.c:679
 msgid "Exit"
@@ -308,106 +304,103 @@ msgstr "Esci"
 
 #: ball/st_demo.c:683 ball/st_demo.c:781
 msgid "Keep"
-msgstr "Continua"
+msgstr "Mantieni"
 
 #: ball/st_demo.c:684 ball/st_demo.c:782
 msgid "Delete"
-msgstr "Cancella"
+msgstr "Elimina"
 
-#: ball/st_demo.c:688 ball/st_pause.c:135 putt/st_all.c:676
+#: ball/st_demo.c:688 ball/st_pause.c:108 putt/st_all.c:707
 msgid "Continue"
 msgstr "Continua"
 
 #: ball/st_demo.c:690
 msgid "Repeat"
-msgstr "Ripeti"
+msgstr "Rivedi"
 
 #: ball/st_demo.c:777
 msgid "Delete Replay?"
-msgstr "Eliminare il Replay?"
+msgstr "Eliminare il replay?"
 
-#: ball/st_demo.c:831 ball/st_level.c:262
+#: ball/st_demo.c:831 ball/st_level.c:251
 msgid "Warning!"
 msgstr "Attenzione!"
 
 #: ball/st_demo.c:833
-#, fuzzy
-#| msgid ""
-#| "The current replay was recorded with a\\different (or unknown) version of "
-#| "this level.\\Be prepared to encounter visual errors.\\"
 msgid ""
 "The current replay was recorded with a\n"
 "different (or unknown) version of this level.\n"
 "Be prepared to encounter visual errors.\n"
 msgstr ""
-"Il Raplay riproduce\\una differente versione differente (forse sconosciuta)"
-"\\del livello. Potrebbero\\verificarsi errori.\\"
+"Questo replay è stato registrato con\n"
+"una versione diversa (o sconosciuta) del livello.\n"
+"Potrebbero comparire errori grafici.\n"
 
 #: ball/st_done.c:59
 msgid "New Set Record"
-msgstr "Nuovo Record generale"
+msgstr "Nuovo record della serie"
 
 #: ball/st_done.c:60
 msgid "Set Complete"
-msgstr "Set Completato!"
+msgstr "Serie completata"
 
 #: ball/st_done.c:79
 msgid "Select Level"
-msgstr "Seleziona un livello"
+msgstr "Scegli il livello"
 
-#: ball/st_fail.c:86
+#: ball/st_fail.c:85
 msgid "Fall-out!"
-msgstr "Sei Caduto!"
+msgstr "Caduta!"
 
-#: ball/st_fail.c:88
+#: ball/st_fail.c:87
 msgid "Time's Up!"
 msgstr "Tempo scaduto!"
 
-#: ball/st_fail.c:104
+#: ball/st_fail.c:103
 msgid "Back To Menu"
-msgstr ""
+msgstr "Torna al menu"
 
-#: ball/st_fail.c:107 ball/st_goal.c:221
+#: ball/st_fail.c:108 ball/st_fail.c:110 ball/st_goal.c:220
 msgid "Next Level"
-msgstr "Livello Successivo"
+msgstr "Livello successivo"
 
-#: ball/st_fail.c:110 ball/st_goal.c:224
+#: ball/st_fail.c:114 ball/st_goal.c:223
 msgid "Retry Level"
-msgstr "Riprova"
+msgstr "Riprova il livello"
 
-#: ball/st_fail.c:113 ball/st_goal.c:227
+#: ball/st_fail.c:117 ball/st_goal.c:226
 msgid "Save Replay"
-msgstr "Salva Replay"
+msgstr "Salva il replay"
 
-#: ball/st_game_link.c:109
+#: ball/st_game_link.c:126
 #, c-format
 msgid "Loading (%d%%)..."
-msgstr ""
+msgstr "Caricamento (%d%%)..."
 
-#: ball/st_game_link.c:113 ball/st_game_link.c:146 ball/st_game_link.c:197
-#: ball/st_game_link.c:263 share/st_common.c:1036
+#: ball/st_game_link.c:130 ball/st_game_link.c:163 ball/st_game_link.c:214
+#: ball/st_game_link.c:280 ball/st_game_link.c:315 share/st_common.c:1074
 msgid "Loading..."
-msgstr ""
+msgstr "Caricamento..."
 
-#: ball/st_game_link.c:181
+#: ball/st_game_link.c:198
 msgid "Loading (100%)..."
-msgstr ""
+msgstr "Caricamento (100%)..."
+
+#: ball/st_goal.c:98
+msgid "New Record"
+msgstr "Nuovo record"
 
 #: ball/st_goal.c:99
-msgid "New Record"
-msgstr "Nuovo Record"
-
-#: ball/st_goal.c:100
 msgid "GOAL"
-msgstr "FINITO!"
+msgstr "TRAGUARDO"
 
-#: ball/st_goal.c:216 ball/st_goal.c:218
+#: ball/st_goal.c:215 ball/st_goal.c:217
 msgid "Finish"
-msgstr "Esci"
+msgstr "Fine"
 
 #: ball/st_help.c:110
 msgid "Tricks"
-msgstr "Trucchi"
+msgstr "Tecniche"
 
 #: ball/st_help.c:111
 msgid "Modes"
@@ -418,148 +411,141 @@ msgid "Rules"
 msgstr "Regole"
 
 #: ball/st_help.c:124
-#, fuzzy
-#| msgid ""
-#| "Move the mouse or joystick\\or use keyboard arrows to\\tilt the floor "
-#| "causing the\\ball to roll.\\"
 msgid ""
 "Move the mouse or joystick\n"
 "or use keyboard arrows to\n"
 "tilt the floor causing the\n"
 "ball to roll.\n"
 msgstr ""
-"Con il mouse, il joystick o le frecce\\ della testiera muovi il\\piano per "
-"spostare la pallina."
+"Muovi il mouse o il joystick\n"
+"o usa le frecce della tastiera\n"
+"per inclinare il piano\n"
+"e far rotolare la pallina.\n"
 
 #: ball/st_help.c:129
-#, fuzzy
-#| msgid ""
-#| "Roll over coins to collect\\them.  Collect coins to\\unlock the goal and "
-#| "finish\\the level.\\"
 msgid ""
 "Roll over coins to collect\n"
 "them.  Collect coins to\n"
 "unlock the goal and finish\n"
 "the level.\n"
 msgstr ""
-"Salta sulle monetine per\\catturarle. Prendine abbastanza\\ per sbloccare il "
-"goal\\ e finire la sfida!.\\"
+"Passa sopra le monete per\n"
+"raccoglierle. Raccoglile per\n"
+"sbloccare il traguardo e\n"
+"finire il livello.\n"
 
 #: ball/st_help.c:189
-#, fuzzy
-#| msgid ""
-#| "Left and right mouse buttons rotate the view.\\Hold Shift for faster view "
-#| "rotation."
 msgid ""
 "Left and right mouse buttons rotate the view\n"
 "Hold Shift for faster view rotation."
 msgstr ""
-"Il tasti del mouse ruotano la visuale. \\Premi shift per una rotazione "
-"veloce."
+"I tasti sinistro e destro del mouse ruotano la visuale.\n"
+"Tieni premuto Maiusc per ruotarla più velocemente."
 
 #: ball/st_help.c:191
 msgid "Exit / Pause"
 msgstr "Esci / Pausa"
 
 #: ball/st_help.c:195
-#, fuzzy
-#| msgid "Retry Level"
 msgid "Restart Level"
-msgstr "Riprova"
+msgstr "Ricomincia il livello"
 
 #: ball/st_help.c:196
 msgid "Screenshot"
 msgstr "Screenshot"
 
 #: ball/st_help.c:267
-#, fuzzy
-#| msgid ""
-#| "Finish a level before the time runs out.\\You need to collect coins in "
-#| "order to open the goal."
 msgid ""
 "Finish a level before the time runs out.\n"
 "You need to collect coins in order to open the goal."
 msgstr ""
-"Termina il livello prima dello scadere\\ del tempo per completare il livello."
-"\\ Prendi tutte le monete per raggiungere l'obiettivo."
+"Finisci il livello prima che scada il tempo.\n"
+"Per aprire il traguardo devi raccogliere monete."
 
 #: ball/st_help.c:280
-#, fuzzy
-#| msgid ""
-#| "Start playing from the first level of the set.\\You start with only three "
-#| "balls, do not lose them.\\Earn an extra ball for each 100 coins collected."
 msgid ""
 "Start playing from the first level of the set.\n"
 "You start with only three balls, do not lose them.\n"
 "Earn an extra ball for each 100 coins collected."
 msgstr ""
-"Si comincia con il primo livello del set.\\Hai a disposizione 3 palline."
-"\\100 monete fanno guadagnare una pallina extra."
+"Comincia dal primo livello della serie.\n"
+"Hai solo tre palline: non perderle.\n"
+"Ogni 100 monete raccolte guadagni una pallina extra."
 
 #: ball/st_help.c:294
-#, fuzzy
-#| msgid ""
-#| "Corners can be used to jump.\\Get rolling and take aim\\at the angle. You "
-#| "may be able\\to reach new places.\\"
 msgid ""
 "Corners can be used to jump.\n"
 "Get rolling and take aim\n"
 "at the angle. You may be able\n"
 "to reach new places.\n"
 msgstr ""
-"Gli angoli sono ottimi per\\ saltare. Rotola velocemente verso\\un angolo "
-"per spiccare il volo.\\ Devi esserne capace, però.\\"
+"Puoi usare gli angoli per saltare.\n"
+"Prendi velocità e punta\n"
+"verso l'angolo. Potresti\n"
+"raggiungere nuovi luoghi.\n"
 
 #: ball/st_help.c:299
-#, fuzzy
-#| msgid ""
-#| "Tilting in 2 directions increases\\the slope. Use the manual camera\\and "
-#| "turn the camera by 45\\degrees for best results.\\"
 msgid ""
 "Tilting in 2 directions increases\n"
 "the slope. Use the manual camera\n"
 "and turn the camera by 45\n"
 "degrees for best results.\n"
 msgstr ""
-"Inclinarsi in due direzioni aumenta\\la pendenza. Usa la visuale manuale\\e "
-"girati di 45 gradi per\\i risultati migliori.\\"
+"Inclinare in 2 direzioni aumenta\n"
+"la pendenza. Per risultati migliori\n"
+"usa la visuale manuale e ruotala\n"
+"di 45 gradi.\n"
 
 #: ball/st_help.c:322 ball/st_help.c:332
 msgid "Watch demo"
-msgstr "Guarda demo"
+msgstr "Guarda la demo"
 
-#: ball/st_level.c:91 ball/st_level.c:107
+#: ball/st_level.c:92 ball/st_level.c:108
 #, c-format
 msgid "Standalone level"
 msgstr "Livello singolo"
 
-#: ball/st_level.c:99
+#: ball/st_level.c:100
 #, c-format
 msgid "Bonus Level %s"
-msgstr "Livello Bonus %s"
+msgstr "Livello bonus %s"
 
-#: ball/st_level.c:101
+#: ball/st_level.c:102
 #, c-format
 msgid "Level %s"
 msgstr "Livello %s"
 
-#: ball/st_level.c:147 share/st_common.c:811 share/st_package.c:501
-#, fuzzy
-#| msgid "Restart"
+#: ball/st_level.c:145 share/st_common.c:849 share/st_package.c:502
 msgid "Start"
-msgstr "Riparti"
+msgstr "Inizia"
 
-#: ball/st_level.c:264
-#, fuzzy
-#| msgid ""
-#| "A replay file could not be opened for writing.\\This game will not be "
-#| "recorded.\\"
+#: ball/st_level.c:253
 msgid ""
 "A replay file could not be opened for writing.\n"
 "This game will not be recorded.\n"
 msgstr ""
-"Impossibile scrivere un file di replay.\\Questa partita non verrà registrata."
-"\\"
+"Impossibile aprire un file di replay in scrittura.\n"
+"Questa partita non verrà registrata.\n"
+
+#: ball/st_level.c:383
+msgid "Give Up?"
+msgstr "Abbandonare?"
+
+#: ball/st_level.c:387
+msgid ""
+"You are playing in challenge mode.\n"
+"Do you want to abandon this run?"
+msgstr ""
+"Stai giocando in modalità sfida.\n"
+"Vuoi abbandonare questa partita?"
+
+#: ball/st_level.c:395 ball/st_pause.c:103
+msgid "Give Up"
+msgstr "Abbandona"
+
+#: ball/st_level.c:397
+msgid "Never!"
+msgstr "Mai!"
 
 #: ball/st_name.c:114
 msgid "OK"
@@ -567,23 +553,19 @@ msgstr "OK"
 
 #: ball/st_name.c:116 ball/st_save.c:115 ball/st_save.c:224
 msgid "Cancel"
-msgstr "Cancellare"
+msgstr "Annulla"
 
 #: ball/st_over.c:43
 msgid "GAME OVER"
-msgstr "Game Over"
+msgstr "GAME OVER"
 
-#: ball/st_pause.c:102 putt/st_all.c:670
+#: ball/st_pause.c:97 putt/st_all.c:701
 msgid "Paused"
 msgstr "Pausa"
 
-#: ball/st_pause.c:112
-msgid "Give Up"
-msgstr ""
-
-#: ball/st_pause.c:124
+#: ball/st_pause.c:106
 msgid "Restart"
-msgstr "Riparti"
+msgstr "Ricomincia"
 
 #: ball/st_play.c:109
 msgid "Ready?"
@@ -595,11 +577,11 @@ msgstr "Partenza..."
 
 #: ball/st_play.c:369
 msgid "GO!"
-msgstr "Via"
+msgstr "VIA!"
 
 #: ball/st_save.c:102
 msgid "Replay Name"
-msgstr "Nome del Replay"
+msgstr "Nome del replay"
 
 #: ball/st_save.c:113
 msgid "Save"
@@ -611,11 +593,11 @@ msgstr "Sovrascrivere?"
 
 #: ball/st_save.c:225
 msgid "Overwrite"
-msgstr "Sovrascrivo"
+msgstr "Sovrascrivi"
 
-#: ball/st_set.c:116 share/package.c:888
+#: ball/st_set.c:116 share/package.c:875
 msgid "Level Set"
-msgstr "Level Set"
+msgstr "Serie di livelli"
 
 #. Translators: ‘menu^’ is not displayed to users but is a
 #. contextual prefix so that if the same string appears in a
@@ -627,33 +609,57 @@ msgstr "Level Set"
 #. Please remove contextual prefixes like ‘menu^’ from the output
 #. translation strings.
 #.
-#: ball/st_title.c:161 ball/st_title.c:201
+#: ball/st_title.c:168 ball/st_title.c:235
 msgid "menu^Cheat"
-msgstr "Imbroglia"
+msgstr "Trucchi"
 
-#: ball/st_title.c:167 ball/st_title.c:204 putt/st_all.c:236
+#: ball/st_title.c:174 ball/st_title.c:238 putt/st_all.c:243
 msgid "menu^Play"
 msgstr "Gioca"
 
-#: ball/st_title.c:207
+#: ball/st_title.c:186
+msgid "Leading the fight against thwomps since 2003"
+msgstr "In prima linea contro i thwomp dal 2003"
+
+#: ball/st_title.c:187
+msgid "Over 1,000,000 fallouts... and counting"
+msgstr "Oltre 1.000.000 di cadute... e non è finita"
+
+#: ball/st_title.c:188
+msgid "Fallout 995,996,997,998,999, ***NUMERIC OVERFLOW***"
+msgstr "Caduta 995.996.997.998.999, ***OVERFLOW NUMERICO***"
+
+#: ball/st_title.c:189
+msgid "Not compatible with Minecraft"
+msgstr "Non compatibile con Minecraft"
+
+#: ball/st_title.c:190
+msgid "Super Not-So-Empty Ball"
+msgstr "Super pallina non proprio vuota"
+
+#: ball/st_title.c:191
+msgid "The monkeys ran away"
+msgstr "Le scimmie sono scappate"
+
+#: ball/st_title.c:241
 msgid "menu^Replay"
 msgstr "Replay"
 
-#: ball/st_title.c:208
+#: ball/st_title.c:244 share/st_package.c:382 share/st_package.c:401
+msgid "Addons"
+msgstr "Extra"
+
+#: ball/st_title.c:246 ball/st_title.c:291
 msgid "menu^Help"
-msgstr "Info"
+msgstr "Aiuto"
 
-#: ball/st_title.c:209 putt/st_all.c:237
+#: ball/st_title.c:248 putt/st_all.c:244
 msgid "menu^Options"
-msgstr "Configura"
+msgstr "Opzioni"
 
-#: ball/st_title.c:210 putt/st_all.c:238
+#: ball/st_title.c:249 putt/st_all.c:245
 msgid "menu^Exit"
 msgstr "Esci"
-
-#: ball/st_title.c:240 share/st_package.c:382 share/st_package.c:401
-msgid "Addons"
-msgstr ""
 
 #: ball/util.c:29
 msgid "Hard"
@@ -661,7 +667,7 @@ msgstr "Difficile"
 
 #: ball/util.c:30
 msgid "Medium"
-msgstr "Normale"
+msgstr "Medio"
 
 #: ball/util.c:31
 msgid "Easy"
@@ -673,224 +679,224 @@ msgstr "Non disponibile"
 
 #: ball/util.c:179 ball/util.c:229
 msgid "Most Coins"
-msgstr "Record di Monete"
+msgstr "Più monete"
 
 #: ball/util.c:186 ball/util.c:233
 msgid "Best Times"
-msgstr "Miglior Tempo"
+msgstr "Tempi migliori"
 
 #: ball/util.c:193 ball/util.c:237
 msgid "Fast Unlock"
-msgstr "Sbloccaggio Veloce"
+msgstr "Sblocco rapido"
 
 #: ball/util.c:206
 msgid "Change Name"
-msgstr "Cambia Nome"
+msgstr "Cambia nome"
 
 #: ball/util.c:333
 msgid "caps"
-msgstr "Caps"
+msgstr "Maiusc"
 
-#: share/package.c:890
-#, fuzzy
-#| msgid "Balls"
+#: share/package.c:877
 msgid "Ball"
-msgstr "Palline"
+msgstr "Pallina"
 
-#: share/package.c:892
-#, fuzzy
-#| msgid "Select Course"
+#: share/package.c:879
 msgid "Course"
-msgstr "Seleziona Percorso"
+msgstr "Percorso"
 
-#: share/package.c:894
+#: share/package.c:881
 msgid "Base"
-msgstr ""
+msgstr "Base"
 
-#: share/package.c:896
+#: share/package.c:883
 msgid "Theme"
-msgstr ""
+msgstr "Tema"
 
-#: share/st_common.c:343
+#: share/st_common.c:373
 msgid "2x"
 msgstr "2x"
 
-#: share/st_common.c:344
+#: share/st_common.c:374
 msgid "4x"
 msgstr "4x"
 
-#: share/st_common.c:345
+#: share/st_common.c:375
 msgid "8x"
 msgstr "8x"
 
-#: share/st_common.c:359
+#: share/st_common.c:389
 msgid "Unknown Display"
-msgstr "Schermo Sconosciuto"
+msgstr "Schermo sconosciuto"
 
-#: share/st_common.c:363 share/st_common.c:469
+#: share/st_common.c:393 share/st_common.c:507
 msgid "Display"
 msgstr "Schermo"
 
-#: share/st_common.c:369
+#: share/st_common.c:399
 msgid "Fullscreen"
-msgstr "Fullscreen"
+msgstr "Schermo intero"
 
-#: share/st_common.c:372 share/st_common.c:566
+#: share/st_common.c:402 share/st_common.c:604
 msgid "Resolution"
 msgstr "Risoluzione"
 
-#: share/st_common.c:387
+#: share/st_common.c:417
 msgid "HMD"
 msgstr "HMD"
 
-#: share/st_common.c:393
+#: share/st_common.c:423
 msgid "V-Sync"
 msgstr "V-Sync"
 
-#: share/st_common.c:395
+#: share/st_common.c:425
 msgid "Antialiasing"
 msgstr "Antialiasing"
 
-#: share/st_common.c:401
+#: share/st_common.c:431
 msgid "Reflection"
-msgstr "Specchi"
+msgstr "Riflessi"
 
-#: share/st_common.c:403
+#: share/st_common.c:433
 msgid "Background"
 msgstr "Sfondo"
 
-#: share/st_common.c:405
+#: share/st_common.c:435
 msgid "Shadow"
 msgstr "Ombra"
 
-#: share/st_common.c:804
+#: share/st_common.c:441
+msgid "Transitions"
+msgstr "Transizioni"
+
+#: share/st_common.c:842
 msgid "Button A"
-msgstr ""
+msgstr "Pulsante A"
 
-#: share/st_common.c:805
+#: share/st_common.c:843
 msgid "Button B"
-msgstr ""
+msgstr "Pulsante B"
 
-#: share/st_common.c:806
+#: share/st_common.c:844
 msgid "Button X"
-msgstr ""
+msgstr "Pulsante X"
 
-#: share/st_common.c:807
+#: share/st_common.c:845
 msgid "Button Y"
-msgstr ""
+msgstr "Pulsante Y"
 
-#: share/st_common.c:808
+#: share/st_common.c:846
 msgid "Button L1"
-msgstr ""
+msgstr "Pulsante L1"
 
-#: share/st_common.c:809
+#: share/st_common.c:847
 msgid "Button R1"
-msgstr ""
+msgstr "Pulsante R1"
 
-#: share/st_common.c:810 putt/st_conf.c:172
+#: share/st_common.c:848 putt/st_conf.c:172
 msgid "Select"
 msgstr "Seleziona"
 
-#: share/st_common.c:815
+#: share/st_common.c:853
 msgid "X Axis 1"
-msgstr ""
+msgstr "Asse X 1"
 
-#: share/st_common.c:816
+#: share/st_common.c:854
 msgid "Y Axis 1"
-msgstr ""
+msgstr "Asse Y 1"
 
-#: share/st_common.c:817
+#: share/st_common.c:855
 msgid "X Axis 2"
-msgstr ""
+msgstr "Asse X 2"
 
-#: share/st_common.c:818
+#: share/st_common.c:856
 msgid "Y Axis 2"
-msgstr ""
+msgstr "Asse Y 2"
 
-#: share/st_common.c:933
+#: share/st_common.c:971
 msgid "Press a button..."
-msgstr ""
+msgstr "Premi un pulsante..."
 
-#: share/st_common.c:943
+#: share/st_common.c:981
 msgid "Move a stick..."
-msgstr ""
+msgstr "Muovi una levetta..."
 
 #: share/st_package.c:389
 msgid "No addons found"
-msgstr ""
+msgstr "Nessun extra trovato"
 
-#: share/st_package.c:450 share/st_package.c:518
+#: share/st_package.c:450 share/st_package.c:519
 msgid "Install"
-msgstr ""
+msgstr "Installa"
 
-#: share/st_package.c:516
+#: share/st_package.c:517
 msgid "Update"
-msgstr ""
+msgstr "Aggiorna"
 
-#: putt/hole.c:161 putt/hud.c:53 putt/st_all.c:102 putt/st_all.c:163
+#: putt/hole.c:161 putt/hud.c:66 putt/st_all.c:105 putt/st_all.c:166
 msgid "Par"
 msgstr "Par"
 
-#: putt/hole.c:163 putt/st_all.c:103 putt/st_all.c:164
+#: putt/hole.c:163 putt/st_all.c:106 putt/st_all.c:167
 msgid "P1"
 msgstr "G1"
 
-#: putt/hole.c:164 putt/st_all.c:104 putt/st_all.c:165
+#: putt/hole.c:164 putt/st_all.c:107 putt/st_all.c:168
 msgid "P2"
 msgstr "G2"
 
-#: putt/hole.c:165 putt/st_all.c:105 putt/st_all.c:166
+#: putt/hole.c:165 putt/st_all.c:108 putt/st_all.c:169
 msgid "P3"
 msgstr "G3"
 
-#: putt/hole.c:166 putt/st_all.c:106 putt/st_all.c:167
+#: putt/hole.c:166 putt/st_all.c:109 putt/st_all.c:170
 msgid "P4"
 msgstr "G4"
 
-#: putt/st_all.c:70
+#: putt/st_all.c:73
 msgid "O"
-msgstr "F"
+msgstr "A"
 
-#: putt/st_all.c:119
+#: putt/st_all.c:122
 msgid "Tot"
 msgstr "Tot"
 
-#: putt/st_all.c:131
+#: putt/st_all.c:134
 msgid "I"
-msgstr "S"
+msgstr "R"
 
-#: putt/st_all.c:368
+#: putt/st_all.c:397
 msgid "Select Course"
-msgstr "Seleziona Percorso"
+msgstr "Scegli il percorso"
 
-#: putt/st_all.c:536
+#: putt/st_all.c:567
 msgid "Players?"
 msgstr "Giocatori?"
 
-#: putt/st_all.c:675
+#: putt/st_all.c:706
 msgid "Quit"
 msgstr "Esci"
 
-#: putt/st_all.c:760
+#: putt/st_all.c:791
 #, c-format
 msgid "Hole %02d"
 msgstr "Buca %02d"
 
-#: putt/st_all.c:1112
+#: putt/st_all.c:1263
 msgid "It's In!"
-msgstr "In Buca!"
+msgstr "In buca!"
 
-#: putt/st_all.c:1258
+#: putt/st_all.c:1409
 msgid "1 Stroke Penalty"
-msgstr "Penalità"
+msgstr "1 colpo di penalità"
 
-#: putt/st_all.c:1338
+#: putt/st_all.c:1489
 msgid "Scores"
-msgstr "Punteggio"
+msgstr "Punteggi"
 
-#: putt/st_all.c:1391
+#: putt/st_all.c:1542
 msgid "Final Scores"
-msgstr "Punteggio Finale"
+msgstr "Punteggi finali"
 
 #: data/set-easy.txt
 msgid "Neverball Easy"
@@ -901,8 +907,9 @@ msgid ""
 "Difficulty: Beginner through Intermediate\\\\25 levels with a smooth "
 "learning curve.\\Read level introductions for gameplay tips.\\ \\"
 msgstr ""
-"Difficoltà: da Facile a Medio\\\\25 livelli per imparare a giocare.\\Leggi i "
-"trucchi e le istruzioni negli intro.\\ \\"
+"Difficoltà: da principiante a intermedio\\\\25 livelli con una curva di "
+"apprendimento graduale.\\Leggi le introduzioni dei livelli per consigli di "
+"gioco.\\ \\"
 
 #: data/set-medium.txt
 msgid "Neverball Medium"
@@ -914,8 +921,8 @@ msgid ""
 "balanced\\challenge for players. Try to claim\\some of the records provided."
 "\\"
 msgstr ""
-"Difficoltà: Da Facile a Difficile\\\\25 livelli con qualche sfida "
-"equilibrata.\\Batti i record.\\ \\"
+"Difficoltà: da principiante a esperto\\\\25 livelli che offrono una "
+"sfida\\equilibrata. Prova a conquistare\\alcuni dei record proposti.\\"
 
 #: data/set-hard.txt
 msgid "Neverball Hard"
@@ -927,44 +934,45 @@ msgid ""
 "challenge for\\the experienced player. Try to claim\\Best Times, Most Coins, "
 "and Fast Unlock records.\\"
 msgstr ""
-"Difficoltà: Da Medio a Difficile\\\\25 livelli con molte difficoltà in "
-"più\\per i giocatori più esperienti.\\Batti tutti i record.\\"
+"Difficoltà: da intermedio a esperto\\\\25 livelli più impegnativi per\\i "
+"giocatori esperti. Prova a conquistare\\i record di tempi migliori, più "
+"monete e sblocco rapido.\\"
 
 #: data/set-mym.txt
 msgid "Tour de force"
-msgstr "Tour de Force"
+msgstr "Tour de force"
 
 #: data/set-mym.txt
 msgid ""
 "Difficulty: Expert through Insane\\\\25 levels with even greater challenge."
 "\\Author: Mehdi Yousfi-Monod (mym)\\ \\"
 msgstr ""
-"Difficoltà: Da Difficile a Estremo\\\\25 livelli con sfide più grandi."
+"Difficoltà: da esperto a folle\\\\25 livelli ancora più impegnativi."
 "\\Autore: Mehdi Yousfi-Monod (mym)\\ \\"
 
 #: data/set-mym2.txt
 msgid "Retour de force"
-msgstr "Retour de Force"
+msgstr "Retour de force"
 
 #: data/set-mym2.txt
 msgid ""
 "Difficulty: A little bit harder than my first set.\\\\More challenge, "
 "particularly for grabbing coins.\\Author: Mehdi Yousfi-Monod (mym)\\ \\"
 msgstr ""
-"Un po più difficile del Tour de Force\\un set che necessita di grinta e di "
-"passione\\per il gioco.\\Autor: Mehdi Yousfi-Monod (mym)\\ \\"
+"Difficoltà: un po' più difficile della mia prima serie.\\\\Più impegnativa, "
+"soprattutto nel raccogliere le monete.\\Autore: Mehdi Yousfi-Monod (mym)\\ \\"
 
 #: data/set-fwp.txt
 msgid "Nevermania"
-msgstr "Nevermanìa"
+msgstr "Nevermania"
 
 #: data/set-fwp.txt
 msgid ""
 "Difficulty: Expert through Impossible\\\\Assorted levels for advanced "
 "players.\\Author: Florian Priester\\\\"
 msgstr ""
-"Difficoltà: Da Difficile a Impossibile\\\\Set per giocatori veramente "
-"appassionati.\\Autore: Florian Priester"
+"Difficoltà: da esperto a impossibile\\\\Livelli assortiti per giocatori "
+"avanzati.\\Autore: Florian Priester\\\\"
 
 #: data/set-tones.txt
 msgid "Tones Levels"
@@ -972,86 +980,85 @@ msgstr "Tones Levels"
 
 #: data/set-tones.txt
 msgid "Difficulty: Moderate to Difficult.\\\\Author: Ian Walker\\\\"
-msgstr "Difficoltà: Da Facile a Difficile.\\\\Autorer: Ian Walker\\\\"
+msgstr "Difficoltà: da media ad alta.\\\\Autore: Ian Walker\\\\"
 
 #: data/set-misc.txt
 msgid "Neverball Misc"
-msgstr "Neverball Elements"
+msgstr "Neverball Misc"
 
 #: data/set-misc.txt
 msgid "Unsorted levels\\For testing purposes\\\\\\\\"
-msgstr "Livelli abbandonati\\Solo uso a scopo di test\\\\\\\\"
+msgstr "Livelli non ordinati\\A scopo di test\\\\\\\\"
 
 #: data/holes-putt.txt
 msgid ""
 "The original 18-hole Neverputt course.\\With a gentle learning curve.\\ "
 "\\Difficulty: Easy to Medium\\Author: rlk\\"
 msgstr ""
-"Il percorso originale di neverputt.\\cominciamo con le cose semplici."
-"\\Autor: rlk\\"
+"Il percorso originale di Neverputt da 18 buche.\\Con una curva di "
+"apprendimento graduale.\\ \\Difficoltà: da bassa a media\\Autore: rlk\\"
 
 #: data/holes-paxed.txt
 msgid "Another 18-hole course\\ \\ \\Difficulty: Medium\\Author: paxed\\"
 msgstr ""
-"Ancora un percorso con 18 buche\\ \\ \\Difficoltà media\\Autor: paxed\\"
+"Un altro percorso da 18 buche\\ \\ \\Difficoltà: media\\Autore: paxed\\"
 
 #: data/holes-paxed2.txt
 msgid "Yet Another 18-hole course\\ \\ \\Difficulty: Medium\\Author: paxed\\"
-msgstr "Indovina...\\ \\ \\Autor: paxed\\"
+msgstr ""
+"Ancora un altro percorso da 18 buche\\ \\ \\Difficoltà: media\\Autore: "
+"paxed\\"
 
 #: data/holes-paxed3.txt
 msgid "Even More Holes\\ \\ \\Difficulty: Medium\\Author: paxed\\"
-msgstr "Ancora tante buche...\\ \\ \\Dificuldade: Média\\Autor: paxed\\"
+msgstr "Ancora più buche\\ \\ \\Difficoltà: media\\Autore: paxed\\"
 
 #: data/holes-abc.txt
 msgid ""
 "A 26-hole course\\following the alphabet\\\\Difficulty: Hard\\Author: paxed\\"
 msgstr ""
-"stavolta sono 26 buche\\che seguono l'ordine alfabetico\\\\Difficoltà: "
-"Difficile\\Autor: paxed\\"
+"Un percorso da 26 buche\\che segue l'alfabeto\\\\Difficoltà: alta\\Autore: "
+"paxed\\"
 
 #: data/holes-slippi.txt
 msgid "Crazy Golf\\ \\\\Difficulty: Easy to Medium\\Author: slippifishi\\"
-msgstr "Crazy Golf\\ \\\\Difficoltà: facile - medio\\Autor: slippifishi\\"
+msgstr "Crazy Golf\\ \\\\Difficoltà: da bassa a media\\Autore: slippifishi\\"
 
 #: data/holes-kk.txt
 msgid ""
 "Tricky Golf\\\\An 18-hole course with many challenges\\Difficulty: Expert "
 "Through Insane\\Author: Byron James Johnson"
 msgstr ""
-"Geometria Golfistica\\\\18 buche da incubo.\\forse impossibili\\Autor: Byron "
-"James Johnson"
+"Tricky Golf\\\\Un percorso da 18 buche pieno di sfide\\Difficoltà: da "
+"esperto a folle\\Autore: Byron James Johnson"
 
 #: data/holes-vidski.txt
 msgid ""
 "Golf Jambalaya\\\\Vidski's infamous course.\\Difficulty: Medium to hard."
 "\\Author: vidski\\"
 msgstr ""
-"Golf Jambalaya\\\\Il corso infame di Vidski.\\Difficoltà: Da Medio a "
-"Difficile.\\Autore: Vidski\\"
+"Golf Jambalaya\\\\Il famigerato percorso di Vidski.\\Difficoltà: da media ad "
+"alta.\\Autore: vidski\\"
 
 #: data/holes-iCourse.txt
-#, fuzzy
-#| msgid ""
-#| "Reshaun's Easy-Putt\\\\Difficulty: Easy through Hard\\Author: Reshaun "
-#| "Francis"
 msgid ""
 "Reshaun's iPutt Course\\\\\\Difficulty: Easy through Hard\\Author: Reshaun "
 "Francis"
 msgstr ""
-"Reshaun's Facile\\\\Difficoltà: Da facile a difficile\\Autore: Reshaun "
-"Francis"
+"Il percorso iPutt di Reshaun\\\\\\Difficoltà: da bassa ad alta\\Autore: "
+"Reshaun Francis"
 
 #: data/gui/title.map data/map-medium/title.map
 msgid "Neverball\\\\http://neverball.org\\\\Created by Robert Kooima\\"
-msgstr "Neverball\\Creato da Robert Kooima\\"
+msgstr "Neverball\\\\http://neverball.org\\\\Creato da Robert Kooima\\"
 
 #: data/map-easy/bumper.map
 msgid ""
 "Try to avoid being hit by moving objects.\\One bump can throw the "
 "ball\\completely out of control.\\"
 msgstr ""
-"Cerca di non sbattere contro quello che si muove\\occhio alle spinte.\\"
+"Cerca di non farti colpire dagli oggetti in movimento.\\Un solo urto può "
+"farti perdere\\completamente il controllo della pallina.\\"
 
 #: data/map-easy/bumps.map
 msgid ""
@@ -1059,7 +1066,9 @@ msgid ""
 "the\\ball will land.  If you're feeling confident in\\your mastery of "
 "bouncing, take a risk\\for a big payoff.\\"
 msgstr ""
-"Cerca di controllare la palla.\\Se te la senti potresti anche rischiare..."
+"Impara a controllare una pallina che rimbalza.\\Guarda l'ombra per capire "
+"dove\\atterrerà la pallina. Se ti senti sicuro\\nel controllare i rimbalzi, "
+"corri il rischio\\per una grossa ricompensa.\\"
 
 #: data/map-easy/coins.map
 msgid ""
@@ -1067,15 +1076,17 @@ msgid ""
 "blue coins are worth 10.\\Get to the goal before time expires!\\\\Click to "
 "begin.\\"
 msgstr ""
-"Hai bisogno solo di 50 monete\\ o potresti cercare di raccoglierle tutte...\\"
+"Stavolta devi raccogliere 50 monete per sbloccare il traguardo.\\Le monete "
+"rosse valgono 5, quelle blu valgono 10.\\Raggiungi il traguardo prima che "
+"scada il tempo!\\\\Fai clic per iniziare.\\"
 
 #: data/map-easy/corners.map
 msgid ""
 "Here are some more opportunities for you to\\fall off into the void. Hit the "
 "bump hard to\\grab some big coins and score a short time.\\"
 msgstr ""
-"Un'ottima occasione per cadere nel vuoto\\ cerca di impiegarci meno tempo "
-"possibile, però\\"
+"Ecco altre occasioni per\\cadere nel vuoto. Colpisci forte il dosso "
+"per\\prendere le monete grandi e fare un tempo breve.\\"
 
 #: data/map-easy/curved.map
 msgid ""
@@ -1083,8 +1094,9 @@ msgid ""
 "floor\\and maintain precise control.\\Build some momentum to reach the "
 "corners.\\"
 msgstr ""
-"un po come prima\\fai rotolare la pallina e mantieni il controllo.\\ poi "
-"cerca di arrivare agli angoli\\"
+"Come prima, ma senza rotelle.\\Tieni la pallina su un piano orizzontale\\e "
+"mantieni un controllo preciso.\\Prendi un po' di slancio per raggiungere gli "
+"angoli.\\"
 
 #: data/map-easy/easy.map data/map-misc/centrifuge.map
 #: data/map-misc/texture-debug.map data/map-misc/timer-test.map
@@ -1092,16 +1104,17 @@ msgid ""
 "Move the mouse to tilt the floor.\\Collect 10 coins to unlock the goal."
 "\\Guide the ball to the goal to\\finish the level.\\\\Click to begin.\\"
 msgstr ""
-"Usa le frecce o il mouse per inclinare il piano.\\ raccogli 10 monetine e "
-"poi entra nell'obiettivo\\"
+"Muovi il mouse per inclinare il piano.\\Raccogli 10 monete per sbloccare il "
+"traguardo.\\Porta la pallina al traguardo per\\finire il livello.\\\\Fai "
+"clic per iniziare.\\"
 
 #: data/map-easy/easyhalfpipe.map
 msgid ""
 "Half-pipes can be fun,\\but they make it easy to fall out.\\Don't over "
 "accelerate and you will\\be able to stay in control."
 msgstr ""
-"Le acrobazie sono divertenti ma attento a quello che fai\\ modera la "
-"velocità e non accelerare troppo.\\"
+"Gli half-pipe sono divertenti,\\ma è facile cadere fuori.\\Non accelerare "
+"troppo e riuscirai\\a mantenere il controllo."
 
 #: data/map-easy/fence.map
 msgid ""
@@ -1109,32 +1122,34 @@ msgid ""
 "remains level.\\This way, you maintain full control of the ball.\\Use "
 "momentum to get up to the big coins.\\"
 msgstr ""
-"attento all'inclinazione: cerca di compensarla\\ e di mantenere il controllo "
-"della velocità.\\"
+"''Piano'' è relativo.\\Impara a tenere il pavimento inclinato\\in modo che "
+"un pendio resti in piano.\\Così mantieni il pieno controllo della pallina."
+"\\Usa lo slancio per arrivare fino alle monete grandi.\\"
 
 #: data/map-easy/goals.map
 msgid ""
 "There are 100 coins here.\\This one shouldn't be too difficult,\\if you "
 "don't accidentally make a goal first.\\"
 msgstr ""
-"100 monete a tua completa disposizione.\\ non sarebbe difficile, ma...\\ "
-"potresti chiudere il livello molto prim.\\"
+"Qui ci sono 100 monete.\\Non dovrebbe essere troppo difficile,\\se prima non "
+"finisci per sbaglio in un traguardo.\\"
 
 #: data/map-easy/goslow.map
 msgid ""
 "Tilt the floor as little as possible.\\Less tilt means lower speed.\\Lower "
 "speed means better control.\\Watch the clock and use the time wisely.\\"
 msgstr ""
-"Meno inclini il piano, più riuscirai a conrollare la velocità.\\Guarda "
-"l'orologio e controlla che il tempo non scada.\\"
+"Inclina il piano il meno possibile.\\Meno inclinazione vuol dire meno "
+"velocità.\\Meno velocità vuol dire più controllo.\\Tieni d'occhio l'orologio "
+"e usa bene il tempo.\\"
 
 #: data/map-easy/greed.map
 msgid ""
 "Each bridge is narrower than the one before.\\But each pays better than the "
 "last as well!\\You get to decide how far you go on this one.\\"
 msgstr ""
-"questo percorso è più difficile del previsto.\\suppongo, però che tu possa "
-"fare comunque\\ un buon lavoro.\\"
+"Ogni ponte è più stretto del precedente,\\ma rende anche più del precedente!"
+"\\Qui decidi tu fin dove spingerti.\\"
 
 #: data/map-easy/groundbreak.map
 msgid ""
@@ -1142,8 +1157,9 @@ msgid ""
 "will\\require some planning.\\\\Hint: often it is faster to avoid\\a hole "
 "instead of falling into it."
 msgstr ""
-"Raggiungere il goal non è difficile.\\ la parte complicata è raccogliere "
-"tutte le monetine.\\"
+"Arrivare al traguardo\\non dovrebbe essere un problema,\\ma per prendere "
+"tutte le monete\\servirà un po' di pianificazione.\\\\Suggerimento: spesso è "
+"più veloce evitare\\una buca che caderci dentro."
 
 #: data/map-easy/hole.map
 msgid ""
@@ -1151,8 +1167,9 @@ msgid ""
 "down\\early. You need just as much room to slow\\down as you did to speed up."
 "\\"
 msgstr ""
-"Stai lontano dal bordo!\\se provi a partire troppo spedito perderai\\ il "
-"controllo.\\"
+"Stai lontano dai bordi!\\Quando ti avvicini a un salto, comincia a "
+"frenare\\in anticipo. Per rallentare ti serve tanto spazio\\quanto ne hai "
+"usato per accelerare.\\"
 
 #: data/map-easy/lollipop.map
 msgid ""
@@ -1160,24 +1177,26 @@ msgid ""
 "\\but with some experimentation and practice,\\you'll be able to collect "
 "them all."
 msgstr ""
-"Segui il cammino della Via del Caramello!\\\\è una sfida raccogliere anche "
-"le monete blu,\\ ma se ti impegni potresti riuscirci.\\"
+"Segui la strada caramellata di giallo!\\\\Le monete blu sono particolarmente "
+"difficili,\\ma con un po' di prove e di pratica\\riuscirai a raccoglierle "
+"tutte."
 
 #: data/map-easy/maze.map
 msgid ""
 "The ball wants to rebound uncontrollably\\in a narrow passage. Keep it slow "
 "and\\off the walls. All the coins are collectable\\in the given time.\\"
 msgstr ""
-"La palla vorrebbe passare agevolmente in questo labirinto\\pensa a "
-"controllarla chechi va piano va sano e va lontano!!.\\"
+"In un passaggio stretto la pallina tende\\a rimbalzare senza controllo. "
+"Tienila lenta e\\lontana dalle pareti. Tutte le monete si "
+"possono\\raccogliere nel tempo a disposizione.\\"
 
 #: data/map-easy/mazebump.map
 msgid ""
 "Puzzling but profitable.\\\\Take time to observe the motions\\of the bumpers "
 "- it will help you\\to reach the goal."
 msgstr ""
-"Complicato ma non impossibile.\\\\studia con calma il movimento\\dei Bumps e "
-"cerca di non varti ''thwompare'' via.\\"
+"Un rompicapo, ma redditizio.\\\\Prenditi il tempo di osservare i "
+"movimenti\\dei respingenti: ti aiuterà\\a raggiungere il traguardo."
 
 #: data/map-easy/mover.map
 msgid ""
@@ -1185,16 +1204,17 @@ msgid ""
 "precise balance to stay there.\\Don't let it move out from under you.\\Ride "
 "the platforms to grab the big coins.\\"
 msgstr ""
-"Una piattaforma che si muove è sempre una rogna.\\Usa il tempo nel modo "
-"corretto e preciso per\\non cadere giù.\\"
+"Una piattaforma mobile può essere insidiosa.\\Ci vuole tempismo per "
+"salirci\\ed equilibrio per restarci.\\Non lasciare che ti scivoli via da "
+"sotto.\\Sali sulle piattaforme per prendere le monete grandi.\\"
 
 #: data/map-easy/peasy.map
 msgid ""
 "Mouse buttons rotate the view.\\Press Escape to pause or quit.\\\\\\\\Click "
 "to begin.\\"
 msgstr ""
-"I tasti del mouse ruotano la visuale\\premi 'esc' per mettere in pausa o "
-"uscire \\\\Clicca per iniziare.\\"
+"I tasti del mouse ruotano la visuale.\\Premi Esc per mettere in pausa o "
+"uscire.\\\\\\\\Fai clic per iniziare.\\"
 
 #: data/map-easy/roundcoins.map
 msgid ""
@@ -1202,30 +1222,31 @@ msgid ""
 "steady.\\You can collect many coins by\\keeping the ball in one place.\\Too "
 "much movement and you will fall off."
 msgstr ""
-"Quando sei su un'ascensore,\\cerca di essere sulla giusta traiettoria.\\puoi "
-"prendere un po' di monete.\\più ti muovi e più hai possibilità di cadere."
+"Quando sei sugli ascensori,\\fai piccole correzioni per tenere ferma la "
+"pallina.\\Puoi raccogliere molte monete\\tenendo la pallina in un unico punto."
+"\\Se ti muovi troppo, cadi."
 
 #: data/map-easy/roundlaby.map
 msgid ""
 "There is only one path to reach the goal,\\but lots of paths for collecting "
 "coins.\\Make sure you collect enough\\to unlock the goal."
 msgstr ""
-"Solo una via porta al Goal, ma tante portano alle monete.\\ assicurati di "
-"prenderne abbastanza."
+"C'è un solo percorso per raggiungere il traguardo,\\ma tanti per raccogliere "
+"monete.\\Assicurati di raccoglierne abbastanza\\da sbloccare il traguardo."
 
 #: data/map-easy/slalom.map
 msgid ""
 "Follow the trail of coins to reach the goal.\\If you hit a post while moving "
 "quickly,\\you will bounce far off course."
 msgstr ""
-"Segui le monete per raggiungere il goal.\\se sbatti contro un palo cadrai "
-"sicuramente\\ fuori dal percorso."
+"Segui la scia di monete per raggiungere il traguardo.\\Se urti un paletto "
+"mentre vai veloce,\\rimbalzerai lontano dal percorso."
 
 #: data/map-easy/slightcurve.map
 msgid "Hills require more speed to get over.\\Be careful not to go too fast!"
 msgstr ""
-"Le colline, per essere superate, richiedono più velocità.\\Ma attento a non "
-"esagerare"
+"Per superare le colline serve più velocità.\\Attento a non andare troppo "
+"veloce!"
 
 #: data/map-easy/speedbumps.map
 msgid ""
@@ -1233,166 +1254,168 @@ msgid ""
 "of movement.\\Use the rails to steady yourself,\\and collect the coins you "
 "need\\to open the goal."
 msgstr ""
-"Quando la palla è su una piattaforma in movimento,\\si direzionerà in quella "
-"direzione.\\usa le ringhiere per equilibrarti e collezionare monete per\\ "
-"completare il livello."
+"Quando la pallina è su una piattaforma mobile,\\viene trascinata nella "
+"direzione del movimento.\\Usa le sponde per stabilizzarti\\e raccogli le "
+"monete che ti servono\\per aprire il traguardo."
 
 #: data/map-easy/thwomp2.map
 msgid "Grab all the coins...\\but don't get bullied!"
-msgstr "prendi tutte le monete!!\\ma attento non venire \"thwompato\"."
+msgstr "Prendi tutte le monete...\\ma non farti strapazzare!"
 
 #: data/map-easy/wakka.map
 msgid ""
 "Here's another coin grab.\\Perhaps you already know a good route."
 "\\Teleportation might come in handy.\\"
-msgstr "Ancora una fiera delle monete.\\Cerca la via migliore."
+msgstr ""
+"Un'altra caccia alle monete.\\Forse conosci già un buon percorso.\\Il "
+"teletrasporto potrebbe tornarti utile.\\"
 
 #: data/map-fwp/adventure.map
 msgid "=Adventure=\\Many things to do, coins to collect, risks to take."
 msgstr ""
-"=La Giungla=\\Troppe cose da fare, troppe monete da prendere\\troppi rischi "
-"da correre.\\"
+"=Avventura=\\Tante cose da fare, monete da raccogliere, rischi da correre."
 
 #: data/map-fwp/atrium.map
 msgid "=Atrium=\\Remove the coins from their columns."
-msgstr "=Ingresso=\\poche monete, 4 colonne."
+msgstr "=Atrio=\\Togli le monete dalle loro colonne."
 
 #: data/map-fwp/buoys.map
 msgid "=Buoys=\\He who controls the timers, controls the gates."
-msgstr "=Boe=\\Chi controlla i timer, controlla i cancelli"
+msgstr "=Boe=\\Chi controlla i timer controlla i cancelli."
 
 #: data/map-fwp/cargo.map
 msgid "=Cargo=\\Let yourself be carried away."
-msgstr "=Cargo=\\Lasciati trasportare. cerca di non muoverti troppo."
+msgstr "=Cargo=\\Lasciati trasportare."
 
 #: data/map-fwp/confetti.map
 msgid "=Confetti=\\Help! There has got to be a way through this mess."
-msgstr "=Confetti=\\Aiuto! Esisterà un modo per andare dall'altra\\ parte?."
+msgstr "=Coriandoli=\\Aiuto! Ci sarà pure un modo di uscire da questo caos."
 
 #: data/map-fwp/discs.map
 msgid "=Discs=\\Used correctly, the platforms will take you to the goal."
-msgstr ""
-"=Discos=\\Se usate correttamente, le piattaforme\\ti porteranno dritte "
-"all'obiettivo."
+msgstr "=Dischi=\\Usate bene, le piattaforme ti porteranno al traguardo."
 
 #: data/map-fwp/inferno.map
 msgid "=Inferno=\\The fire thwomps will try to foil your mission."
-msgstr "=Inferno=\\I thwomp di fuoco cercheranno di fermarti."
+msgstr ""
+"=Inferno=\\I thwomp di fuoco cercheranno di mandare a monte la tua missione."
 
 #: data/map-fwp/ladybirds.map
 msgid "=Ladybirds=\\Don't let them bug you."
-msgstr "=Coccinette=\\Non farti travolgere"
+msgstr "=Coccinelle=\\Non farti infastidire."
 
 #: data/map-fwp/mountains.map
 msgid "=Mountains=\\Ups and downs are a part of life."
-msgstr "=Montanhas=\\Gli alti e bassi della vita..."
+msgstr "=Montagne=\\Gli alti e bassi fanno parte della vita."
 
 #: data/map-fwp/museum.map
 msgid "=Museum=\\Please do not touch the exhibits."
-msgstr "=Museo=\\Non toccare le vetrine."
+msgstr "=Museo=\\Si prega di non toccare le opere esposte."
 
 #: data/map-fwp/oddities.map
 msgid "=Oddities=\\Something is not quite right here..."
-msgstr "=strani avvenimenti=\\Qualcosa non va..."
+msgstr "=Stranezze=\\Qui c'è qualcosa che non quadra..."
 
 #: data/map-fwp/rails.map
 msgid "=Rails=\\Do not lose your balance."
-msgstr "=Binari=\\Non perdere l'equilibrio!."
+msgstr "=Binari=\\Non perdere l'equilibrio."
 
 #: data/map-fwp/ramps.map
 msgid "=Ramps=\\Can you make it to the top?"
-msgstr "=Scalette=\\Sai arrivare in cima?"
+msgstr "=Rampe=\\Riesci ad arrivare in cima?"
 
 #: data/map-fwp/rings.map
 msgid "=Rings=\\Roll your way through this trap."
-msgstr "=Anelli=\\Rotola dentro questa trappola."
+msgstr "=Anelli=\\Fatti strada rotolando in questa trappola."
 
 #: data/map-fwp/slope.map
 msgid "=Slope=\\Try not to become a modern-day Sisyphus."
-msgstr "=Dislivello=\\Tenta di non stracciarti troppo."
+msgstr "=Pendio=\\Cerca di non diventare un Sisifo dei giorni nostri."
 
 #: data/map-fwp/spacetime.map
 msgid "=Spacetime=\\Not much space, not much time."
-msgstr "=Spazio-Tempo=\\Poco spazio, poco tempo."
+msgstr "=Spaziotempo=\\Poco spazio, poco tempo."
 
 #: data/map-fwp/swarm.map
 msgid "=Swarm=\\Warning: Trespassers will be thwomped."
-msgstr "=Manicomio=\\Avviso: Certi individui non sanno controllarsi."
+msgstr "=Sciame=\\Attenzione: i trasgressori verranno thwompati."
 
 #: data/map-fwp/tennis.map
 msgid "=Tennis=\\There is plenty of prize money, and it's up for grabs."
-msgstr ""
-"=Tennis=\\una versione del gioco del tennis,\\ solo che ci sono alcune "
-"monete da raccogliere.coletadas."
+msgstr "=Tennis=\\In palio c'è un ricco montepremi, tutto da conquistare."
 
 #: data/map-fwp/tree.map
 msgid "=Tree=\\Follow the spiral staircase to the goal."
-msgstr "=L'albero=\\Segui la spirale fino alla cima."
+msgstr "=Albero=\\Segui la scala a chiocciola fino al traguardo."
 
 #: data/map-fwp/ufo.map
 msgid "=UFO=\\Ride the spaceship they don't want you to know about."
-msgstr "=Alieni=\\Pilota una nave spaziale, loro ceracheranno di impedirtelo."
+msgstr "=UFO=\\Sali sull'astronave di cui non vogliono farti sapere nulla."
 
 #: data/map-hard/airways.map
 msgid "2 switches have to be enabled\\to open the path to the goal."
-msgstr "Due Switch devono essere attivati\\per aprire la strada per il goal."
+msgstr ""
+"Bisogna attivare 2 interruttori\\per aprire la strada verso il traguardo."
 
 #: data/map-hard/check.map
 msgid "There's not enough floor here.\\Hopefully that's not a problem.\\"
-msgstr "Non c'è tutto il pavimento!.\\Spero che non sia un problema!."
+msgstr "Qui il pavimento scarseggia.\\Speriamo che non sia un problema.\\"
 
 #: data/map-hard/curbs.map
 msgid ""
 "To make progress here you'll need to hit the\\edges hard and control your "
 "bouncing.\\It's often easiest to hit the curb at a corner.\\"
 msgstr ""
-"Per fare pratica non hai bisogno di andare contro i bordi\\ spesso, però ti "
-"verrà voglia di farlo."
+"Per andare avanti qui dovrai colpire forte\\i bordi e controllare i rimbalzi."
+"\\Spesso è più facile colpire il cordolo in un angolo.\\"
 
 #: data/map-hard/flip.map
 msgid ""
 "Thus Neverball is a puzzle game?\\Remove the red to unlock the goal.\\Each "
 "trigger switches colors in direct contact."
 msgstr ""
-"Ma neverball è un gioco di puzzle?\\Rendi gli switches verdi per sbloccare "
-"il goal."
+"Quindi Neverball è un gioco di logica?\\Elimina il rosso per sbloccare il "
+"traguardo.\\Ogni interruttore inverte i colori di quelli a contatto."
 
 #: data/map-hard/frogger.map
 msgid "Ribbit!\\"
-msgstr "Ribbit!\\"
+msgstr "Cra cra!\\"
 
 #: data/map-hard/gaps.map
 msgid ""
 "Time the switches carefully to synchronize\\the motion of the platforms."
 "\\Move quickly across the gaps.\\"
 msgstr ""
-"Sincronizza gli interruttori cautamente\\per far muovere le piattaforme."
+"Usa gli interruttori al momento giusto per\\sincronizzare il movimento delle "
+"piattaforme.\\Attraversa in fretta i vuoti.\\"
 
 #: data/map-hard/grid.map
 msgid "Yes, the ball does fit quite nicely through\\those little holes.\\"
-msgstr "Si, la palla ci passa tranquillamente dentro le buche.\\"
+msgstr "Sì, la pallina passa proprio bene\\attraverso quei buchi piccoli.\\"
 
 #: data/map-hard/hallways.map
 msgid ""
 "Control your speed and your bounces.\\Teleporters will always bring "
 "you\\back somewhere in the level."
-msgstr "Controlla la velocità. i teletrasporti saranno\\tutto per te."
+msgstr ""
+"Controlla la velocità e i rimbalzi.\\I teletrasporti ti riporteranno "
+"sempre\\da qualche parte nel livello."
 
 #: data/map-hard/hump.map
 msgid "Momentum may work against you.\\"
-msgstr "descrivere questo livello è inutile"
+msgstr "Lo slancio potrebbe giocare a tuo sfavore.\\"
 
 #: data/map-hard/invis.map
 msgid ""
 "Allow your greed to guide you.\\For an added challenge,\\try to get to all "
 "of the coins.\\It can be done without guesswork.\\"
 msgstr ""
-"La griglia ti guiderà. per darti un obiettivo più difficile,\\prova a "
-"prendere tutte le monete."
+"Lasciati guidare dall'avidità.\\Per una sfida in più,\\prova a raggiungere "
+"tutte le monete.\\Si può fare senza tirare a indovinare.\\"
 
 #: data/map-hard/movers.map
 msgid "Go for a ride.\\"
-msgstr "Va e ritorna!\\"
+msgstr "Fatti un giro.\\"
 
 #: data/map-hard/nostairs.map
 msgid ""
@@ -1400,62 +1423,65 @@ msgid ""
 "hard way.\\Of course, by going the easy way\\you can forget about all\\those "
 "red and blue coins."
 msgstr ""
-"Ci sono due goal ma uno ti impedirà di prendere\\ tutte le monete. però è "
-"più semplice. quale prendere?"
+"Qui ci sono due traguardi.\\Puoi completare questo livello\\nel modo facile "
+"o in quello difficile.\\Ovviamente, scegliendo quello facile,\\puoi dire "
+"addio a tutte\\quelle monete rosse e blu."
 
 #: data/map-hard/paths.map
 msgid "So many different paths to take...\\have you tried all of them?"
-msgstr "tutte le strade portano a Roma...\\le hai provate tutte?"
+msgstr "Tante strade diverse da prendere...\\le hai provate tutte?"
 
 #: data/map-hard/pipe.map
 msgid "Ceci n'est pas une pipe.\\"
-msgstr "Questa non è una pipa.\\"
+msgstr "Ceci n'est pas une pipe.\\"
 
 #: data/map-hard/poker.map
 msgid "Slow and steady.\\"
-msgstr "Lento\\\\\\Molto lento...\\"
+msgstr "Piano e con costanza.\\"
 
 #: data/map-hard/pyramid.map
 msgid ""
 "You'll only get about 15 seconds at each step,\\so don't delay.  Get the "
 "coins and\\get to the next switch.\\"
 msgstr ""
-"Solo 15 secondi per ogni passaggio,\\non tardare a prendere le monete e\\ "
-"prendere i prossimo switch.\\"
+"Hai solo 15 secondi circa per ogni tappa,\\quindi non perdere tempo. Prendi "
+"le monete e\\raggiungi l'interruttore successivo.\\"
 
 #: data/map-hard/quads.map
 msgid "Don't get bullied.\\"
-msgstr "Niente pace! credi in te stesso!!\\"
+msgstr "Non farti strapazzare.\\"
 
 #: data/map-hard/rampup.map
 msgid "I think I can.\\I think I can.\\"
-msgstr "Io lo soooo.\\Io lo soooo.\\"
+msgstr "Ce la posso fare.\\Ce la posso fare.\\"
 
 #: data/map-hard/ring.map
 msgid "So close, yet so very far.\\"
-msgstr "Così chiuso, così lontano.\\"
+msgstr "Così vicino, eppure così lontano.\\"
 
 #: data/map-hard/risers.map data/map-misc/edge-test.map
 msgid ""
 "Ride the elevators to the top.\\They move quickly,\\so don't dally too long."
 "\\"
 msgstr ""
-"Segui il cammino delle piattaforme fino alla cima.\\poi con calma avvicinati "
-"all'obiettivo.\\"
+"Sali con gli ascensori fino in cima.\\Si muovono in fretta,\\quindi non "
+"indugiare troppo.\\"
 
 #: data/map-hard/spiralin.map
 msgid "Have fun picking up those\\red and blue coins.\\"
-msgstr "Divertiti ad acchiappare le monete blu e rosse"
+msgstr "Divertiti a raccogliere quelle\\monete rosse e blu.\\"
 
 #: data/map-hard/spread.map
 msgid "Don't worry.\\The green part isn't going anywhere.\\"
-msgstr "Non preoccuparti: la parte verde non\\porta da nessuna parte.\\"
+msgstr "Non preoccuparti.\\La parte verde non scappa.\\"
 
 #: data/map-hard/sync.map
 msgid ""
 "Use the switches to set the platforms\\in motion.  Time it so they "
 "come\\together in the middle.\\"
-msgstr "Usa gli switch per impostare il ritmo\\del movimento."
+msgstr ""
+"Usa gli interruttori per mettere in moto\\le piattaforme. Fai in modo che si "
+"incontrino\\al centro.\\"
 
 #: data/map-hard/teleport.map
 msgid ""
@@ -1463,57 +1489,65 @@ msgid ""
 "\\Remember that the ball carries its momentum\\through a teleporter, so plan "
 "ahead.\\"
 msgstr ""
-"La palla deve entrare completamente nel teletrasporto\\in ordine. ricorda "
-"che la palla cadrà\\se non hai i riflessi pronti.\\"
+"La pallina deve essere tutta dentro un teletrasporto\\per attivarlo."
+"\\Ricorda che la pallina conserva lo slancio\\attraverso il teletrasporto, "
+"quindi pensaci prima.\\"
 
 #: data/map-hard/tilt.map
 msgid "The floor is as flat as you make it.\\"
-msgstr "Serve una descrizione?\\"
+msgstr "Il pavimento è tanto piano quanto lo rendi tu.\\"
 
 #: data/map-medium/accordian.map
 msgid "Stairway to heaven"
-msgstr "La via per il paradiso.\\"
+msgstr "Stairway to heaven"
 
 #: data/map-medium/angle.map
 msgid ""
 "Those bridges are angled.\\Each is narrower and steeper than the last.\\Take "
 "the easy cash or\\go all the way for a big payoff.\\"
 msgstr ""
-"I passaggi sono inclinati e molto\\ stretti. potresti cadere facilmente.\\"
+"Questi ponti sono inclinati.\\Ognuno è più stretto e ripido del precedente."
+"\\Prendi il bottino facile o\\vai fino in fondo per una grossa ricompensa.\\"
 
 #: data/map-medium/coneskeleton.map
 msgid "Plenty of coins for the taking.\\Can you take them all?"
-msgstr "Tante belle monete da prendere.\\Riesci a prenderle tutte?"
+msgstr "Un sacco di monete da prendere.\\Riesci a prenderle tutte?"
 
 #: data/map-medium/cross.map
 msgid ""
 "Use momentum to reach\\the upper platforms,\\but keep the ball in "
 "control\\for safe landing.\\\\The manual view may help here.\\"
 msgstr ""
-"Poco tempo per raggiungere la\\piattaforma più in alto. controlla la "
-"palla\\nel modo più sicuro.\\\\La visuale manuale potrebbe aiutarti.\\"
+"Usa lo slancio per raggiungere\\le piattaforme più in alto,\\ma tieni la "
+"pallina sotto controllo\\per atterrare in sicurezza.\\\\Qui la visuale "
+"manuale può aiutare.\\"
 
 #: data/map-medium/drops.map
 msgid ""
 "Remember to keep an eye on the shadow to\\help control a bouncing ball.  And "
 "don't\\forget to use the mouse buttons to keep the\\ball in view.\\"
-msgstr "Occhio all'ombra!!\\"
+msgstr ""
+"Ricorda di tenere d'occhio l'ombra per\\controllare una pallina che "
+"rimbalza. E non\\dimenticare di usare i tasti del mouse per tenere\\la "
+"pallina in vista.\\"
 
 #: data/map-medium/easytele.map
 msgid "Use teleporters to go\\where you otherwise couldn't.\\"
-msgstr "Usa i teletrasporti per arrivare\\dove non potresti.\\"
+msgstr "Usa i teletrasporti per andare\\dove altrimenti non potresti.\\"
 
 #: data/map-medium/four.map
 msgid "Balance risk versus reward.\\"
-msgstr "La tranquillità porta ricompensa\\"
+msgstr "Bilancia il rischio e la ricompensa.\\"
 
 #: data/map-medium/hardrise.map
 msgid "Ascend the slope to reach your goal.\\(Easier said than done.)"
-msgstr "Scala il dislivello per raggiungere l'obiettivo.\\"
+msgstr ""
+"Risali il pendio per raggiungere il traguardo.\\(Più facile a dirsi che a "
+"farsi.)"
 
 #: data/map-medium/islands.map
 msgid "Catch the train before it leaves the station.\\"
-msgstr "Prendi il treno prima che riparta!\\"
+msgstr "Prendi il treno prima che lasci la stazione.\\"
 
 #: data/map-medium/learngrow.map
 msgid ""
@@ -1521,27 +1555,28 @@ msgid ""
 "make it smaller.\\Other places may require a bigger ball.\\One thing is "
 "certain - you'll want a plan!"
 msgstr ""
-"La palla si inserisce in quei piccoli fori, \\ dove si può solo trovare "
-"qualcosa per renderlo più piccolo.\\ Altri luoghi possono richiedere un "
-"pallone più grande\\ Una cosa è certa: ci vuole un piano!\\"
+"La pallina passerà in quei buchi piccoli,\\se trovi qualcosa che la "
+"rimpicciolisca.\\Altri punti potrebbero richiedere una pallina più grande."
+"\\Una cosa è certa: ti servirà un piano!"
 
 #: data/map-medium/locks.map
 msgid "Hit the switches to move the barriers.\\"
-msgstr "Muovi gli interruttori per abbassare le barriere.\\"
+msgstr "Colpisci gli interruttori per spostare le barriere.\\"
 
 #: data/map-medium/multicurves.map
 msgid ""
 "The temptation to move quickly\\could prove your undoing.\\\\Then again, "
 "maybe not..."
-msgstr "La tentazione di muoversi è forte ma\\ non ti consiglio di cedere.\\"
+msgstr ""
+"La tentazione di andare veloce\\potrebbe esserti fatale.\\\\O forse no..."
 
 #: data/map-medium/plinko.map
 msgid "Take it slowly.\\"
-msgstr "Vá lentamente.\\"
+msgstr "Vacci piano.\\"
 
 #: data/map-medium/qbert.map
 msgid "You can never go home again..."
-msgstr "Non puoi tornare indietro..."
+msgstr "Non si può più tornare a casa..."
 
 #: data/map-medium/rampdn.map
 msgid ""
@@ -1549,82 +1584,99 @@ msgid ""
 "auto-rotation.\\Use the mouse buttons to rotate it manually.\\Press 1 to "
 "return to the auto-rotating view.\\"
 msgstr ""
-"Avrai bisogno di esercitare un certo controllo sulla tua\\visuale qui. Premi "
-"3 per non ruotare.\\ Utilizza i pulsanti del mouse per ruotare manualmente."
-"\\ Premi 1 per tornare alla visuale flessibile.\\"
+"Qui dovrai tenere sotto controllo la\\visuale. Premi 3 per fermare la "
+"rotazione automatica.\\Usa i tasti del mouse per ruotarla a mano.\\Premi 1 "
+"per tornare alla rotazione automatica.\\"
 
 #: data/map-medium/roundfloors.map
 msgid ""
 "This wedding cake is plenty rich,\\but be careful as you go\\to each lower "
 "layer."
-msgstr "Una ''torta'' ben fornita...\\ma attento perchè il tavolo non c'è!"
+msgstr ""
+"Questa torta nuziale è bella ricca,\\ma fai attenzione quando scendi\\a ogni "
+"piano inferiore."
 
 #: data/map-medium/sparselines.map
 msgid ""
 "Bump the logs at speed to change lanes.\\Try to reach the top for an extra "
 "challenge!"
-msgstr "Cerca di raggiungere la cima\\per darti un obiettivo maggiore!"
+msgstr ""
+"Urta i tronchi in velocità per cambiare corsia.\\Prova ad arrivare in cima "
+"per una sfida in più!"
 
 #: data/map-medium/spiraldn.map
 msgid ""
 "Take it slow to keep it away from the edge.\\Or, don't.\\Either way might "
 "work.\\"
-msgstr "Conviene stare lontani dai bordi.\\\\(o no?)\\"
+msgstr ""
+"Vai piano per tenerla lontana dal bordo.\\Oppure no.\\Potrebbe funzionare in "
+"entrambi i modi.\\"
 
 #: data/map-medium/spiralup.map
 msgid ""
 "Just as before, but moving up instead of down.\\No cheating this time.\\"
-msgstr "Come prima, solo verso l'alto.\\ niente imbrogli stavolta.\\"
+msgstr ""
+"Come prima, ma salendo invece di scendere.\\Stavolta niente imbrogli.\\"
 
 #: data/map-medium/stairs.map
 msgid ""
 "Here's yet another test of your ability\\to control bouncing.  Moving down "
 "the\\stairs too quickly can be hazardous.\\"
 msgstr ""
-"Un altro test di abilità\\e di controllo. muoviti lentamente\\giù per le "
-"scale ma non troppo: potrebbe essere\\ un azzardo.\\"
+"Ecco un'altra prova della tua capacità\\di controllare i rimbalzi. Scendere "
+"le\\scale troppo in fretta può essere pericoloso.\\"
 
 #: data/map-medium/telemaze.map
 msgid ""
 "This maze has no walls.\\But that doesn't make the solution\\any easier to "
 "find.\\"
-msgstr "Il labirinto non ha muri\\ma la soluzione è semplice da trovare.\\"
+msgstr ""
+"Questo labirinto non ha muri.\\Ma questo non rende la soluzione\\più facile "
+"da trovare.\\"
 
 #: data/map-medium/timer.map
 msgid ""
 "That one switch controls all five barriers.\\Be quick, because the switch is "
 "on a timer.\\When it expires, the barriers will rise.\\"
-msgstr "Un unico switch, cinque muri.\\ attento allo scadere del timer.\\"
+msgstr ""
+"Quell'unico interruttore controlla tutte e cinque le barriere.\\Sbrigati, "
+"perché l'interruttore è a tempo.\\Quando scade, le barriere si rialzano.\\"
 
 #: data/map-medium/woodmaze.map
 msgid "Follow the trail of coins\\to make it through the labyrinth."
-msgstr "Segui il cammino delle monete ed entra nel labirino."
+msgstr "Segui la scia di monete\\per attraversare il labirinto."
 
 #: data/map-medium/zigzag.map
 msgid ""
 "There are plenty of coins here if you're\\willing to take the time to grab "
 "them.\\"
-msgstr "Troppe monete e poco tempo per prenderle\\ tutte!"
+msgstr ""
+"Qui ci sono un sacco di monete, se sei\\disposto a prenderti il tempo di "
+"raccoglierle.\\"
 
 #: data/map-misc/bigball-old.map
 msgid ""
 "Prisonnier de la boule.\\Living in a sphere.\\Catching all blue coins is a "
 "challenge."
-msgstr "Vivere in una sfera\\ cerca e trova le monete blu."
+msgstr ""
+"Prisonnier de la boule.\\Vivere in una sfera.\\Prendere tutte le monete blu "
+"è una sfida."
 
 #: data/map-misc/billiard.map
 msgid "Try to grab all of the blue coins...\\it won't be easy!"
-msgstr "Tenta di prendere tutte le monete blu.\\non è così facile."
+msgstr "Prova a prendere tutte le monete blu...\\non sarà facile!"
 
 #: data/map-misc/blockers.map
 msgid "Block around the clock."
-msgstr "Blocca e sblocca all'occorrenza il clock-switch"
+msgstr "Blocchi giorno e notte."
 
 #: data/map-misc/bounce.map
 msgid ""
 "Follow the blue coins...\\and learn to control your bounce!\\Hint: Use the "
 "'chase' camera mode."
-msgstr "Segui le monete blu!"
+msgstr ""
+"Segui le monete blu...\\e impara a controllare i rimbalzi!\\Suggerimento: "
+"usa la visuale a inseguimento'."
 
 #: data/map-misc/bounce2.map
 msgid "Follow the arrows."
@@ -1635,82 +1687,85 @@ msgid ""
 "It's a real game of checkers, but no one wins...\\You have to bounce to "
 "reach the blue coins."
 msgstr ""
-"è il gioco della dama!\\ ma nessuno vincerà mai! prova a raccogliere un po' "
-"di monete.\\"
+"È una vera partita a dama, ma nessuno vince...\\Devi rimbalzare per "
+"raggiungere le monete blu."
 
 #: data/map-misc/cube.map
 msgid ""
 "=Rolling Cube=\\\\A rotating 512x512x512 cube. Holds for 5s, flips in 3s!"
 msgstr ""
+"=Cubo rotolante=\\\\Un cubo 512x512x512 che ruota. Resta fermo 5s, si "
+"ribalta in 3s!"
 
 #: data/map-misc/elevator.map
 msgid "Calm and meditation may bring you to the Nirvana."
-msgstr "Raggiungi il Nirvana."
+msgstr "Calma e meditazione possono portarti al nirvana."
 
 #: data/map-misc/freefall-old.map
 msgid "Savoir chuter.\\Follow the blue markers."
-msgstr "Segui i blu markers."
+msgstr "Savoir chuter.\\Segui i segnali blu."
 
 #: data/map-misc/grow_demo.map
 msgid "Use the new coins to change ball size!\\I hope you like it!\\-Dave"
-msgstr "Usa le nuove monete per cambiare la taglia della palla.\\Autore: Dave"
+msgstr ""
+"Usa le nuove monete per cambiare la dimensione della pallina!\\Spero che ti "
+"piaccia!\\-Dave"
 
 #: data/map-misc/groweasy.map
 msgid "There are special coins which can make your\\ball larger or smaller."
 msgstr ""
-"Le monete speciali fanno diventare la\\palla più grande o più piccola.\\"
+"Ci sono monete speciali che possono rendere la\\pallina più grande o più "
+"piccola."
 
 #: data/map-misc/ocean.map
 msgid "Let's go for a swim...\\all the coins are fully submerged.\\"
-msgstr "Andiamo a nuotare?\\Tutte le monete sono sul fondo.\\"
+msgstr ""
+"Andiamo a fare una nuotata...\\tutte le monete sono completamente sommerse.\\"
 
 #: data/map-misc/rotation2.map
-#, fuzzy
-#| msgid ""
-#| "Move the mouse to tilt the floor.\\Collect 10 coins to unlock the goal."
-#| "\\Guide the ball to the goal to\\finish the level.\\\\Click to begin.\\"
 msgid ""
 "Move the mouse to tilt the floor.\\Collect 10 coins to unlock the goal."
 "\\Guide the ball to the goal to\\finish the level.\\\\Click to begin."
 msgstr ""
-"Usa le frecce o il mouse per inclinare il piano.\\ raccogli 10 monetine e "
-"poi entra nell'obiettivo\\"
+"Muovi il mouse per inclinare il piano.\\Raccogli 10 monete per sbloccare il "
+"traguardo.\\Porta la pallina al traguardo per\\finire il livello.\\\\Fai "
+"clic per iniziare."
 
 #: data/map-misc/stairs.map
 msgid "Fall down stairs.\\Ough!\\It hurts."
-msgstr "Ai\\Ouch!!\\Ahia!!\\FA MALE!\\"
+msgstr "Giù per le scale.\\Ahi!\\Che male."
 
 #: data/map-misc/thwomp1.map
 msgid "Just let it happen...\\then start to worry!"
-msgstr "Un buon inizio\\ credo che ti farà male la testa.\\"
+msgstr "Lascia che succeda...\\poi comincia a preoccuparti!"
 
 #: data/map-misc/timer-test_2.map
 msgid "Another test for timer accuracy."
-msgstr "Un altro test per la precisione del timer."
+msgstr "Un altro test sulla precisione del timer."
 
 #: data/map-mym/assault.map
 msgid "Le parcours du combattant.\\Ready for the assault course?"
-msgstr "Sei pronto per entrare in azione?\\"
+msgstr "Le parcours du combattant.\\Pronto per il percorso di guerra?"
 
 #: data/map-mym/circuit1.map
 msgid "La course effrénée.\\Let's run some laps."
-msgstr "La course effrénée.\\Andiamo a fare qualche giro.\\"
+msgstr "La course effrénée.\\Facciamo qualche giro di pista."
 
 #: data/map-mym/circuit2.map
 msgid "Les rampes abruptes.\\Control your speed."
-msgstr "Controllla la velocità (ancora)"
+msgstr "Les rampes abruptes.\\Controlla la velocità."
 
 #: data/map-mym/climb.map
 msgid "L'escalade ardue.\\Do you suffer from vertigo?"
-msgstr "Qualcuni soffre di vertigini?"
+msgstr "L'escalade ardue.\\Soffri di vertigini?"
 
 #: data/map-mym/comeback.map
 msgid "Le cycle éternel.\\Avoid teleporters..."
-msgstr "Attenti ai teletrasporti..."
+msgstr "Le cycle éternel.\\Evita i teletrasporti..."
 
 #: data/map-mym/dance1.map
 msgid "La ballade tranquille.\\What a quiet walk."
-msgstr "Una passeggiatina"
+msgstr "La ballade tranquille.\\Che passeggiata tranquilla."
 
 #: data/map-mym/dance2.map
 msgid ""
@@ -1718,111 +1773,121 @@ msgid ""
 "activating the last moving platform,\\ turn around the Thwomp until the goal "
 "is reachable."
 msgstr ""
-"Danziamo sulla piattaforma!\\Consiglio: Dopo averla attivata, gira attorno "
-"al\\thwomp mentre il goal si rende raggiungibile."
+"La ballade dansante.\\Balliamo sulla piattaforma mobile!\\Suggerimento: dopo "
+"aver attivato l'ultima piattaforma mobile,\\ gira intorno al thwomp finché "
+"il traguardo non è raggiungibile."
 
 #: data/map-mym/descent.map
 msgid "La descente infernale.\\Easy enough to start?"
-msgstr "Un livello abbastanza facile.\\solo per cominciare.."
+msgstr "La descente infernale.\\Abbastanza facile per cominciare?"
 
 #: data/map-mym/drive1.map
 msgid ""
 "La conduite stressante.\\Attention:\\The platform under the ball moves "
 "forward."
-msgstr "Attenzione: la piattaforma si muove in avanti."
+msgstr ""
+"La conduite stressante.\\Attenzione:\\la piattaforma sotto la pallina avanza."
 
 #: data/map-mym/drive2.map
 msgid ""
 "La conduite dangereuse.\\The platform under the ball moves quickly forward."
 "\\You would do well to advance."
 msgstr ""
-"Una passeggiata pericolosa\\ La piattaforma si sta muovendo pericolosamente"
+"La conduite dangereuse.\\La piattaforma sotto la pallina avanza velocemente."
+"\\Faresti bene ad avanzare anche tu."
 
 #: data/map-mym/earthquake.map
 msgid "Le passage incertain.\\Isn't too easy?"
-msgstr "è troppo facile?"
+msgstr "Le passage incertain.\\Non è troppo facile?"
 
 #: data/map-mym/ghosts.map
 msgid "Ghost Valley.\\Make 3 laps to open the goal."
-msgstr "Valle Fantasma.\\Tre giri da completare."
+msgstr "Ghost Valley.\\Fai 3 giri per aprire il traguardo."
 
 #: data/map-mym/glasstower.map
 msgid "La tour de verre.\\Find the way to the exit."
-msgstr "Cerca una via d'uscita."
+msgstr "La tour de verre.\\Trova la strada per l'uscita."
 
 #: data/map-mym/hard.map
 msgid "La maîtrise de Neverball.\\You still think Neverball is too easy?"
-msgstr "La Maìtrise\\ Pensi ancora che sia tutto facile, qui?"
+msgstr ""
+"La maîtrise de Neverball.\\Pensi ancora che Neverball sia troppo facile?"
 
 #: data/map-mym/loop1.map
 msgid "Les boucles renversantes.\\Upside down!"
-msgstr "Da cima a fondo!"
+msgstr "Les boucles renversantes.\\A testa in giù!"
 
 #: data/map-mym/loop2.map
 msgid ""
 "Le contrôle des courbes.\\Find the right angle to turn,\\to jump and to "
 "land..."
-msgstr "cerca l'angolo giusto,\\e buttati..."
+msgstr ""
+"Le contrôle des courbes.\\Trova l'angolo giusto per curvare,\\saltare e "
+"atterrare..."
 
 #: data/map-mym/maze1.map
 msgid "Le chemin dissimulé.\\Test your memory."
-msgstr "Il test della memoria."
+msgstr "Le chemin dissimulé.\\Metti alla prova la tua memoria."
 
 #: data/map-mym/maze2.map
 msgid ""
 "Le labyrinthe fou.\\You know the way, you see it,\\so why are you taking "
 "another one?"
 msgstr ""
-"Il labirinto.\\la via la sai, la stai guardando\\ma riuscirai a completarlo?"
+"Le labyrinthe fou.\\Conosci la strada, la vedi,\\allora perché ne prendi "
+"un'altra?"
 
 #: data/map-mym/narrow.map
 msgid ""
 "Le sentier étroit.\\Patience and timing.\\Tip: maximise speed at the first "
 "slope."
 msgstr ""
-"Le sentier étroit.\\Pazienza e tempismo.\\Tip: corri più velocemente "
-"possibile."
+"Le sentier étroit.\\Pazienza e tempismo.\\Suggerimento: prendi più velocità "
+"possibile sulla prima discesa."
 
 #: data/map-mym/running.map
 msgid "Les épreuves minutées.\\Run baby, run!"
-msgstr "Corri Corri Corri!"
+msgstr "Les épreuves minutées.\\Corri, piccola, corri!"
 
 #: data/map-mym/scrambling.map
 msgid ""
 "Le petit cross.\\Let's go scrambling!\\Stick to the track to optimize speed."
-msgstr "Scorri la pista per ottimizzare la velocità."
+msgstr ""
+"Le petit cross.\\Andiamo a fare cross!\\Resta sulla pista per andare più "
+"veloce."
 
 #: data/map-mym/snow.map
 msgid "La descente rafraîchissante.\\Not so fast, not so fast."
-msgstr "Non cosi veloce, eppure così veloce."
+msgstr "La descente rafraîchissante.\\Non così veloce, non così veloce."
 
 #: data/map-mym/trust.map
 msgid "Le chemin de la foi.\\Self-confidence."
-msgstr "Il Cammino delle fate: ci vuole autostima."
+msgstr "Le chemin de la foi.\\Fiducia in se stessi."
 
 #: data/map-mym/turn.map
 msgid "Le sens trigonométrique.\\Turn, wait and jump."
-msgstr "Gira, aspetta e salta!"
+msgstr "Le sens trigonométrique.\\Gira, aspetta e salta."
 
 #: data/map-mym/up.map
 msgid "L'ascension pressée.\\Only one piece of advice: don't stop!"
-msgstr "Solo un piccolo consiglio: non fermarti!"
+msgstr "L'ascension pressée.\\Un solo consiglio: non fermarti!"
 
 #: data/map-mym2/backforth.map
 msgid "Un va-et-vient frustrant.\\Remember the activation order."
-msgstr "Ricorda l'ordine di attivazione."
+msgstr "Un va-et-vient frustrant.\\Ricorda l'ordine di attivazione."
 
 #: data/map-mym2/basket.map
 msgid "Street Neverball\\Choose your party and score 3 points."
-msgstr "Street Neverball\\Scegli la squadra e segna tre punti."
+msgstr "Street Neverball\\Scegli la tua squadra e segna 3 punti."
 
 #: data/map-mym2/bigball.map
 msgid "La machine à circonvolutions.\\Easy, the goal is just above you."
-msgstr "Fácile, il goal è sopra di te."
+msgstr ""
+"La machine à circonvolutions.\\Facile, il traguardo è proprio sopra di te."
 
 #: data/map-mym2/bigcone.map
 msgid "Le grand cône.\\Living in a cone."
-msgstr "Vivere in un cono."
+msgstr "Le grand cône.\\Vivere in un cono."
 
 #: data/map-mym2/bombman.map
 msgid "Les flammes ardentes.\\Does this remind you of something?"
@@ -1830,15 +1895,15 @@ msgstr "Les flammes ardentes.\\Ti ricorda qualcosa?"
 
 #: data/map-mym2/bounces.map
 msgid "Les sauts du célèbre plombier.\\Follow the coins."
-msgstr "Segui le monete."
+msgstr "Les sauts du célèbre plombier.\\Segui le monete."
 
 #: data/map-mym2/fall.map
 msgid ""
 "Savoir rebondir pour aller plus haut.\\The Neverball Arena.\\Use the 2 "
 "teleports to unlock and reach the goal."
 msgstr ""
-"Neverball Arena.\\una i due teletrasporti per sbloccare e\\ raggiungtere il "
-"goal."
+"Savoir rebondir pour aller plus haut.\\L'arena di Neverball.\\Usa i 2 "
+"teletrasporti per sbloccare e raggiungere il traguardo."
 
 #: data/map-mym2/freefall.map
 msgid ""
@@ -1846,91 +1911,94 @@ msgid ""
 "\\learn to fly and to survive,\\grab half of all coins to open the goal,"
 "\\find and reach the goal,\\and more..."
 msgstr ""
-"Questo livello è ricco di sfide:\\capire il funzionamento,\\capire come fare "
-"per sopravvivere\\e come prendere metà delle monete,\\aprire il goal "
-"entrarci. forse anche altro..."
+"Questo livello è pieno di sfide:\\capire come funziona il livello,\\imparare "
+"a volare e a sopravvivere,\\prendere metà delle monete per aprire il "
+"traguardo,\\trovare e raggiungere il traguardo,\\e altro ancora..."
 
 #: data/map-mym2/grinder.map
 msgid "Le petit moulin.\\The good timing to go in the cabin."
-msgstr "Sincronizza l'entrata nell'ascensore."
+msgstr "Le petit moulin.\\Il momento giusto per entrare nella cabina."
 
 #: data/map-mym2/littlecones.map
 msgid "Ne pas se laisser emporter dans le néant.\\Don't go too low."
-msgstr "Non troppo piano."
+msgstr ""
+"Ne pas se laisser emporter dans le néant.\\Non scendere troppo in basso."
 
 #: data/map-mym2/longpipe.map
 msgid ""
 "Si si, ce tuyau a une fin.\\Living in a pipe.\\Tip: slow down for the last "
 "jump!"
-msgstr "Vivere in un tubo\\Sugg.: diminuisci la velocità nell'ultimo salto."
+msgstr ""
+"Si si, ce tuyau a une fin.\\Vivere in un tubo.\\Suggerimento: rallenta per "
+"l'ultimo salto!"
 
 #: data/map-mym2/morenarrow.map
 msgid "Plus dur que la difficulté.\\Good luck."
-msgstr "Buona Fortuna.\\"
+msgstr "Plus dur que la difficulté.\\Buona fortuna."
 
 #: data/map-mym2/movinglumps.map
 msgid "Être patient.\\Not too hard."
-msgstr "Pazienza.\\"
+msgstr "Être patient.\\Non troppo difficile."
 
 #: data/map-mym2/movingpath.map
 msgid "Le passage éphémère.\\Trust the coins."
-msgstr "Segui le monete.\\"
+msgstr "Le passage éphémère.\\Fidati delle monete."
 
 #: data/map-mym2/push.map
 msgid "Hé, on pousse pas !\\Not too fast, not too slow."
-msgstr "Niente esagerazioni, non troppo veloce,\\ non troppo lento."
+msgstr "Hé, on pousse pas !\\Né troppo veloce, né troppo lento."
 
 #: data/map-mym2/rainbow.map
 msgid "Rainbow Road.\\Do 3 laps to open the goal."
-msgstr "Rainbow Road.\\Fai tre giri per aprire il goal."
+msgstr "Rainbow Road.\\Fai 3 giri per aprire il traguardo."
 
 #: data/map-mym2/rodeo.map
 msgid "Le rodéo de Neverball.\\You'll fall quickly."
-msgstr "Cadrai facilmente, occhio!"
+msgstr "Le rodéo de Neverball.\\Cadrai in fretta."
 
 #: data/map-mym2/runstop.map
 msgid "J'y vais, ou j'y vais pas ?\\Do not dither."
-msgstr "Dove si va, dove si andrà?"
+msgstr "J'y vais, ou j'y vais pas ?\\Non esitare."
 
 #: data/map-mym2/shaker.map
 msgid "Préparez un petit sac.\\The stomach-tester."
-msgstr "La sfida allo stomaco"
+msgstr "Préparez un petit sac.\\La prova per lo stomaco."
 
 #: data/map-mym2/sonic.map
 msgid "Un petit échauffement.\\Welcome to Mehdi's new set!"
-msgstr "Un petit échauffement.\\Benvenuto nel nuovo set di Mehdi"
+msgstr "Un petit échauffement.\\Benvenuto nella nuova serie di Mehdi!"
 
 #: data/map-mym2/speed.map
 msgid "Plus vite que la vitesse.\\The definition of speed."
-msgstr "Plus vite que la vitesse.\\Quello che si dice velocità."
+msgstr "Plus vite que la vitesse.\\La definizione di velocità."
 
 #: data/map-mym2/speeddance.map
 msgid "La danse asiatique\\Trust the arrows."
-msgstr "La danse asiatique\\ Fidati della freccia."
+msgstr "La danse asiatique\\Fidati delle frecce."
 
 #: data/map-mym2/translation.map
 msgid "Suis le mouvement.\\Warning, the road is moving."
-msgstr "Avviso: la pista si sta muovendo"
+msgstr "Suis le mouvement.\\Attenzione, la strada si muove."
 
 #: data/map-mym2/updown.map
 msgid "Tranquille, mais pas trop.\\Sync yourself to the elevators."
-msgstr "Sincronizzati con gli ascensori."
+msgstr "Tranquille, mais pas trop.\\Sincronizzati con gli ascensori."
 
 #: data/map-mym2/webs.map
 msgid "Les toiles attirantes.\\Get out of the webs."
-msgstr "Tirati fuori dalla rete di ciotole"
+msgstr "Les toiles attirantes.\\Esci dalle ragnatele."
 
 #: data/map-tones/bigtube.map
 msgid "Speed is the name of the game."
-msgstr "La velocità è alla base del gioco."
+msgstr "Qui la velocità è tutto."
 
 #: data/map-tones/blue.map
 msgid "Tread carefully...\\and keep moving!\\"
-msgstr "Rimani calmo...\\e continua a muoverti!\\"
+msgstr "Muoviti con cautela...\\e non fermarti!\\"
 
 #: data/map-tones/bumperoo.map
 msgid "Who's the boss around here anyway?"
-msgstr "Chi è il capo qui?"
+msgstr "Ma chi comanda qui, insomma?"
 
 #: data/map-tones/canals.map
 msgid "You might have to get wet\\if you want all the coins."
@@ -1938,84 +2006,87 @@ msgstr "Potresti doverti bagnare\\se vuoi tutte le monete."
 
 #: data/map-tones/check.map
 msgid "Keep your eye on the sky!\\but don't run out of time...\\"
-msgstr "Guarda sempre il cielo!\\Ma non perdere tempo...\\"
+msgstr "Tieni d'occhio il cielo!\\ma non restare senza tempo...\\"
 
 #: data/map-tones/city.map
 msgid "Stepping stones."
-msgstr "Pietre miliari."
+msgstr "Un sasso dopo l'altro."
 
 #: data/map-tones/discs.map
 msgid "Work your way to the top."
-msgstr "Trova un varco per il livello più alto."
+msgstr "Fatti strada fino in cima."
 
 #: data/map-tones/easyian.map
 msgid ""
 "Collect 45 coins to unlock the goal.\\You can use the teleporter to gain "
 "enough speed\\for the jump."
 msgstr ""
-"Prendi 45 monete per sbloccare l'obiettivo.\\Puoi usare il teletrasporto per "
-"aumentare la velocità\\per saltare."
+"Raccogli 45 monete per sbloccare il traguardo.\\Puoi usare il teletrasporto "
+"per prendere abbastanza velocità\\per il salto."
 
 #: data/map-tones/easyone.map
 msgid "Control your speed\\to avoid a bumpy ride."
-msgstr "Controlla la velocità\\per evitare le vie accidentate."
+msgstr "Controlla la velocità\\per evitare un viaggio movimentato."
 
 #: data/map-tones/hotwheels.map
 msgid "Learn the course and stick to the rails!"
-msgstr "Impara il percorso e tieniti sulle rotaie!"
+msgstr "Impara il percorso e resta sui binari!"
 
 #: data/map-tones/hurdles.map
 msgid "Let's start with an easy warm-up.\\Build speed and leap to the goal."
-msgstr "Cominciamo il riscaldamento.\\Prendi velocità e salta sull'obiettivo."
+msgstr ""
+"Cominciamo con un riscaldamento facile.\\Prendi velocità e salta fino al "
+"traguardo."
 
 #: data/map-tones/leaps.map
 msgid "Look before you leap..."
-msgstr "Guarda prima di saltare"
+msgstr "Guarda prima di saltare..."
 
 #: data/map-tones/marble.map
 msgid "Mind your footing!"
-msgstr "Pensa ai tuoi passi!"
+msgstr "Attento a dove metti i piedi!"
 
 #: data/map-tones/marble.map
 msgid "Watch your footing..."
-msgstr "Guarda dove vai..."
+msgstr "Occhio a dove metti i piedi..."
 
 #: data/map-tones/runner.map
 msgid "Walk the plank.\\After the teleport, go for speed!"
-msgstr "Cammina sull'asse.\\Dopo il teletrasporto, corri veloce!"
+msgstr "Cammina sull'asse.\\Dopo il teletrasporto, punta sulla velocità!"
 
 #: data/map-tones/skiball.map
 msgid ""
 "Ski Ball!\\\\Work your way from 10 to 100\\in sequence or you'll fall out."
-msgstr "Ski Ball!\\\\Sblocca le buche da 10 a 100\\in sequenza o cadrai."
+msgstr "Ski Ball!\\\\Procedi da 10 a 100\\in ordine o cadrai."
 
 #: data/map-tones/swish.map
 msgid "Timing is everything."
-msgstr "Il tempo è fondamentale."
+msgstr "Il tempismo è tutto."
 
 #: data/map-tones/swoop.map
 msgid "What goes down must come up!\\"
-msgstr "Ciò che scende deve salire!\\"
+msgstr "Ciò che scende deve risalire!\\"
 
 #: data/map-tones/tonesmaze.map
 msgid ""
 "Make sure you are\\safely on a purple platform\\before 20 seconds have "
 "elapsed!"
 msgstr ""
-"Assicurati di essere\\su una piattaforma viola prima\\che passivo 20 secondi!"
+"Assicurati di essere\\al sicuro su una piattaforma viola\\prima che passino "
+"20 secondi!"
 
 #: data/map-tones/twisted.map
 msgid "Afraid of heights?\\Try not to get dizzy."
-msgstr "Paura delle altezze?\\Non uscirne passo."
+msgstr "Paura dell'altezza?\\Cerca di non farti venire le vertigini."
 
 #: data/map-tones/waves.map
 msgid "Surf's Up !!"
-msgstr "Surfiamo!"
+msgstr "Si va a fare surf!!"
 
 #. Desktop entry comment
 #: dist/neverball.desktop.in
 msgid "A 3D arcade game with a ball"
-msgstr "Un gioco 3D con una pallina pazza"
+msgstr "Un gioco arcade in 3D con una pallina"
 
 #. Desktop entry comment
 #: dist/neverputt.desktop.in
