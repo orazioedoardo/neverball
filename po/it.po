@@ -1090,7 +1090,7 @@ msgid ""
 "bump hard to\\grab some big coins and score a short time.\\"
 msgstr ""
 "Ecco altre occasioni per\\cadere nel vuoto. Colpisci forte il dosso "
-"per\\prendere le monete grandi e fare un tempo breve.\\"
+"per\\prendere le monete più preziose e fare un tempo breve.\\"
 
 #: data/map-easy/curved.map
 msgid ""
@@ -1128,7 +1128,7 @@ msgid ""
 msgstr ""
 "''Piano'' è relativo.\\Impara a tenere il pavimento inclinato\\in modo che "
 "un pendio resti in piano.\\Così mantieni il pieno controllo della pallina."
-"\\Usa lo slancio per arrivare fino alle monete grandi.\\"
+"\\Usa lo slancio per arrivare fino alle monete più preziose.\\"
 
 #: data/map-easy/goals.map
 msgid ""
@@ -1210,7 +1210,7 @@ msgid ""
 msgstr ""
 "Una piattaforma mobile può essere insidiosa.\\Ci vuole tempismo per "
 "salirci\\ed equilibrio per restarci.\\Non lasciare che ti scivoli via da "
-"sotto.\\Sali sulle piattaforme per prendere le monete grandi.\\"
+"sotto.\\Sali sulle piattaforme per prendere le monete più preziose.\\"
 
 #: data/map-easy/peasy.map
 msgid ""
