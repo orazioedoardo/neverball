@@ -70,9 +70,6 @@ static int pause_action(int tok, int val)
         break;
 
     case PAUSE_EXIT:
-        /* Finish the replay as aborted (the challenge's confirmation does it on Yes). */
-        if (curr_mode() != MODE_CHALLENGE)
-            progress_stat(GAME_NONE);
         return goto_abandon();
     }
 
